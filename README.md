@@ -1,9 +1,9 @@
+# Tender Whitepaper
+
 > **最新更新 / Latest update · 2026-12-04**
 >
 > 新增交互式研究站 [Tender Research](https://mk60dn.github.io/Tender-Whitepaper/tender-research/)：支持中英切换、完整导读/精要总纲、深浅色主题、专题分卷与原卷 PDF 预览。
 >
-# Tender Whitepaper
-
 > **最新更新 / Latest update · 2026-11-06**
 >
 > 白皮书已发布 [v1.1](https://mk60dn.github.io/Tender-Whitepaper/whitepaper.html)，把“数字主权”与“新数字经济学”合并为同一套制度架构；[Tender 建模零基础课](https://github.com/MK60DN/Tender/blob/main/docs/teaching/modeling-zero-basics/README.md) 已改为更自然的生活化讲解。
