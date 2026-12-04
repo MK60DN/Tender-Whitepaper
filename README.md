@@ -1,3 +1,7 @@
+> **最新更新 / Latest update · 2026-12-04**
+>
+> 新增交互式研究站 [Tender Research](https://mk60dn.github.io/Tender-Whitepaper/tender-research/)：支持中英切换、完整导读/精要总纲、深浅色主题、专题分卷与原卷 PDF 预览。
+>
 # Tender Whitepaper
 
 > **最新更新 / Latest update · 2026-11-06**
