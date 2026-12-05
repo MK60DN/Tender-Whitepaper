@@ -1,5 +1,8 @@
 # Tender Notes
 
+> 主站已迁移至 [Tender Research](../tender-research/)；实施路线文章位于 [Tender Research · 实施路线](../tender-research/#roadmap)。本目录保留历史文章与生成源，不再作为主入口。
+
+
 面向公众的长文博客，用可读的叙述解释 Tender 白皮书中的预测、心智化、知识森林、成长证据、多人协作与 6G。
 
 ## 当前系列

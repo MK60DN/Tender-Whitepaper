@@ -2,7 +2,7 @@
 
 > **最新更新 / Latest update · 2026-12-05**
 >
-> 新增博客文章 [Tender 应该怎样真正落地：一份 36 个月实施时间表](https://mk60dn.github.io/Tender-Whitepaper/blog/articles/tender-36-month-roadmap.html)：七阶段门、季度节奏、分阶段资金释放、12 个月压缩版与不可提前跨越的红线。时间为规划假设，不是已承诺工期。
+> 新增博客文章 [Tender 应该怎样真正落地：一份 36 个月实施时间表](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#roadmap)：七阶段门、季度节奏、分阶段资金释放、12 个月压缩版与不可提前跨越的红线。时间为规划假设，不是已承诺工期。
 >
 > **最新更新 / Latest update · 2026-12-04**
 >
