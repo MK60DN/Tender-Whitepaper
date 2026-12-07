@@ -20,6 +20,7 @@
     <script type="module" crossorigin src="./assets/index-BsJudkTP.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DBkt4nWN.css">
     <link rel="stylesheet" href="./assets/finance-article.css">
+    <link rel="stylesheet" href="./assets/related-products.css">
 </head>
   <body>
     <div id="root"></div>
@@ -27,78 +28,85 @@
     (() => {
       const root = document.getElementById('root');
       if (!root) return;
-      let loadedHtml = null;
-      let loading = false;
-      let financePage = null;
-      let routingToFinance = false;
+      const routes = {
+        '#finance-accounting': { file: './assets/finance-article.html', nav: 'finance' },
+        '#related-products': { file: './assets/related-products.html', nav: 'products' },
+        '#education-financials': { file: './assets/education-financials.html', nav: 'products' },
+        '#tender-life': { file: './assets/tender-life.html', nav: 'products' }
+      };
+      const cache = new Map();
+      let currentView = null;
+      let currentKey = null;
+      let routing = false;
+      let roadmapClass = null;
       const inactiveClass = 'py-1 transition-colors whitespace-nowrap shrink-0 cursor-pointer border-b-2 text-stone-600 dark:text-stone-400 border-transparent hover:text-stone-950 dark:hover:text-stone-100';
       const activeClass = 'py-1 transition-colors whitespace-nowrap shrink-0 cursor-pointer border-b-2 text-stone-950 dark:text-stone-50 border-[#ea4314]';
       const findRoadmapButton = () => Array.from(document.querySelectorAll('nav button')).find((button) => button.textContent.trim() === '实施路线' || button.textContent.trim() === 'Roadmap');
       const findArticle = () => Array.from(document.querySelectorAll('article')).find((node) => node.textContent.includes('Tender 应该怎样真正落地') || node.textContent.includes('How Tender Should Actually Be Built'));
-      const loadFragment = async () => {
-        if (loadedHtml || loading) return loadedHtml;
-        loading = true;
-        try {
-          const response = await fetch('./assets/finance-article.html');
-          if (!response.ok) throw new Error(`finance article ${response.status}`);
-          loadedHtml = await response.text();
-          return loadedHtml;
-        } catch (error) {
-          console.error(error);
-          return null;
-        } finally {
-          loading = false;
-        }
+      const loadFragment = async (file) => {
+        if (cache.has(file)) return cache.get(file);
+        const response = await fetch(file);
+        if (!response.ok) throw new Error(`${file} ${response.status}`);
+        const html = await response.text();
+        cache.set(file, html);
+        return html;
       };
-      const clearFinanceView = () => {
-        if (financePage) { financePage.remove(); financePage = null; }
+      const setNavState = (active) => {
+        const finance = document.querySelector('[data-finance-nav]');
+        const products = document.querySelector('[data-products-nav]');
+        const roadmap = findRoadmapButton();
+        if (finance) finance.className = active === 'finance' ? activeClass : inactiveClass;
+        if (products) products.className = active === 'products' ? activeClass : inactiveClass;
+        if (roadmap) roadmap.className = active ? inactiveClass : (roadmapClass || roadmap.className);
+      };
+      const clearRouteView = () => {
+        if (currentView) { currentView.remove(); currentView = null; }
+        currentKey = null;
         const article = findArticle();
         if (article) article.style.display = '';
-        const financeButton = document.querySelector('[data-finance-nav]');
-        if (financeButton) financeButton.className = inactiveClass;
+        setNavState(null);
       };
-      const showFinanceView = async () => {
+      const showRoute = async (key) => {
+        const route = routes[key];
         const article = findArticle();
-        if (!article) return false;
-        const html = await loadFragment();
-        if (!html) return false;
-        if (!financePage) {
+        if (!route || !article) return false;
+        const html = await loadFragment(route.file);
+        if (currentKey !== key || !currentView) {
+          if (currentView) currentView.remove();
           const holder = document.createElement('div');
           holder.innerHTML = html;
-          financePage = holder.firstElementChild;
-          article.parentNode.insertBefore(financePage, article);
+          currentView = holder.firstElementChild;
+          article.parentNode.insertBefore(currentView, article);
+          currentKey = key;
         }
         article.style.display = 'none';
-        const financeButton = document.querySelector('[data-finance-nav]');
-        const roadmapButton = findRoadmapButton();
-        if (financeButton) financeButton.className = activeClass;
-        if (roadmapButton) roadmapButton.className = inactiveClass;
+        setNavState(route.nav);
         return true;
       };
-      const openFinance = () => {
-        if (routingToFinance) return;
+      const openRoute = (key) => {
+        if (routing || !routes[key]) return;
         const article = findArticle();
         if (article) {
-          history.replaceState(null, '', '#finance-accounting');
-          showFinanceView();
+          history.replaceState(null, '', key);
+          showRoute(key);
           return;
         }
         const roadmap = findRoadmapButton();
         if (!roadmap) return;
-        routingToFinance = true;
+        routing = true;
         roadmap.click();
         setTimeout(async () => {
-          history.replaceState(null, '', '#finance-accounting');
-          await showFinanceView();
-          routingToFinance = false;
+          history.replaceState(null, '', key);
+          await showRoute(key);
+          routing = false;
         }, 180);
       };
       const reorderNav = () => {
         const nav = document.querySelector('nav');
         if (!nav) return;
         const order = document.documentElement.lang === 'en'
-          ? ['Overview', 'Prediction', 'Individual', 'Shared', 'Appendices', 'Roadmap', 'Financials']
-          : ['总览导读', '预测外化', '个体世界', '共同世界', '附录边界', '实施路线', '财务核算'];
+          ? ['Overview', 'Prediction', 'Individual', 'Shared', 'Appendices', 'Roadmap', 'Financials', 'Products']
+          : ['总览导读', '预测外化', '个体世界', '共同世界', '附录边界', '实施路线', '财务核算', '相关产品'];
         const buttons = Array.from(nav.querySelectorAll('button'));
         const byText = new Map(buttons.map((button) => [button.textContent.trim(), button]));
         const ordered = order.map((label) => byText.get(label)).filter(Boolean);
@@ -111,24 +119,32 @@
         const nav = document.querySelector('nav');
         const roadmap = findRoadmapButton();
         if (!nav || !roadmap) return;
+        if (!roadmapClass) roadmapClass = roadmap.className;
         if (!nav.querySelector('[data-finance-nav]')) {
-          const button = document.createElement('button');
-          button.type = 'button';
-          button.dataset.financeNav = 'true';
-          button.textContent = document.documentElement.lang === 'en' ? 'Financials' : '财务核算';
-          button.className = inactiveClass;
-          button.addEventListener('click', openFinance);
-          roadmap.after(button);
+          const finance = document.createElement('button');
+          finance.type = 'button';
+          finance.dataset.financeNav = 'true';
+          finance.textContent = document.documentElement.lang === 'en' ? 'Financials' : '财务核算';
+          finance.className = inactiveClass;
+          finance.addEventListener('click', () => openRoute('#finance-accounting'));
+          roadmap.after(finance);
+        }
+        if (!nav.querySelector('[data-products-nav]')) {
+          const products = document.createElement('button');
+          products.type = 'button';
+          products.dataset.productsNav = 'true';
+          products.textContent = document.documentElement.lang === 'en' ? 'Products' : '相关产品';
+          products.className = inactiveClass;
+          products.addEventListener('click', () => openRoute('#related-products'));
+          const finance = nav.querySelector('[data-finance-nav]');
+          finance.after(products);
         }
         reorderNav();
       };
       const route = () => {
         installNav();
-        if (location.hash === '#finance-accounting') {
-          openFinance();
-        } else {
-          clearFinanceView();
-        }
+        if (routes[location.hash]) openRoute(location.hash);
+        else clearRouteView();
       };
       new MutationObserver(route).observe(root, { childList: true, subtree: true });
       window.addEventListener('hashchange', () => setTimeout(route, 120));
