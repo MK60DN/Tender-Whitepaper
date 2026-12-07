@@ -93,17 +93,34 @@
           routingToFinance = false;
         }, 180);
       };
+      const reorderNav = () => {
+        const nav = document.querySelector('nav');
+        if (!nav) return;
+        const order = document.documentElement.lang === 'en'
+          ? ['Overview', 'Prediction', 'Individual', 'Shared', 'Appendices', 'Roadmap', 'Financials']
+          : ['总览导读', '预测外化', '个体世界', '共同世界', '附录边界', '实施路线', '财务核算'];
+        const buttons = Array.from(nav.querySelectorAll('button'));
+        const byText = new Map(buttons.map((button) => [button.textContent.trim(), button]));
+        const ordered = order.map((label) => byText.get(label)).filter(Boolean);
+        if (ordered.length !== buttons.length) return;
+        const current = buttons.map((button) => button.textContent.trim()).join('|');
+        const target = ordered.map((button) => button.textContent.trim()).join('|');
+        if (current !== target) nav.append(...ordered);
+      };
       const installNav = () => {
         const nav = document.querySelector('nav');
         const roadmap = findRoadmapButton();
-        if (!nav || !roadmap || nav.querySelector('[data-finance-nav]')) return;
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.dataset.financeNav = 'true';
-        button.textContent = document.documentElement.lang === 'en' ? 'Financials' : '财务核算';
-        button.className = inactiveClass;
-        button.addEventListener('click', openFinance);
-        roadmap.after(button);
+        if (!nav || !roadmap) return;
+        if (!nav.querySelector('[data-finance-nav]')) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.dataset.financeNav = 'true';
+          button.textContent = document.documentElement.lang === 'en' ? 'Financials' : '财务核算';
+          button.className = inactiveClass;
+          button.addEventListener('click', openFinance);
+          roadmap.after(button);
+        }
+        reorderNav();
       };
       const route = () => {
         installNav();
