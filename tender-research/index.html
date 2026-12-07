@@ -23,7 +23,6 @@
     <link rel="stylesheet" href="./assets/related-products.css">
     <link rel="stylesheet" href="./assets/vendor/leaflet/leaflet.css">
     <link rel="stylesheet" href="./assets/market-map.css?v=20261207b">
-    <link rel="stylesheet" href="./assets/life-career-map.css?v=20261207a">
     <script src="./assets/vendor/leaflet/leaflet.js"></script>
 </head>
   <body>
@@ -39,15 +38,10 @@
         '#education-market-size': { file: './assets/education-market-size.html?v=20261207a', nav: 'products' },
         '#education-market-map': { file: './assets/education-market-map.html?v=20261207b', nav: 'products' },
         '#education-competitive-landscape': { file: './assets/education-competitive-landscape.html?v=20261207d', nav: 'products' },
-        '#tender-life-competitive-landscape': { file: './assets/tender-life-competitive-landscape.html?v=20261207a', nav: 'products' },
-        '#tender-life-financials': { file: './assets/tender-life-financials.html?v=20261207a', nav: 'products' },
-        '#tender-life-market-size': { file: './assets/tender-life-market-size.html?v=20261207a', nav: 'products' },
-        '#tender-life-career-map': { file: './assets/tender-life-career-map.html?v=20261207a', nav: 'products' },
         '#tender-life': { file: './assets/tender-life.html', nav: 'products' }
       };
       const cache = new Map();
       let marketScriptPromise = null;
-      let lifeCareerMapScriptPromise = null;
       let currentView = null;
       let currentKey = null;
       let routing = false;
@@ -76,18 +70,6 @@
         });
         return marketScriptPromise;
       };
-      const loadLifeCareerMapScript = () => {
-        if (window.TenderLifeCareerMap) return Promise.resolve();
-        if (lifeCareerMapScriptPromise) return lifeCareerMapScriptPromise;
-        lifeCareerMapScriptPromise = new Promise((resolve, reject) => {
-          const script = document.createElement('script');
-          script.src = './assets/tender-life-career-map.js?v=20261207a';
-          script.onload = resolve;
-          script.onerror = () => reject(new Error('life career map script failed'));
-          document.head.appendChild(script);
-        });
-        return lifeCareerMapScriptPromise;
-      };
       const setNavState = (active) => {
         const finance = document.querySelector('[data-finance-nav]');
         const products = document.querySelector('[data-products-nav]');
@@ -99,7 +81,6 @@
       const clearRouteView = () => {
         if (currentView) {
           if (currentKey === '#education-market-map' && window.TenderMarketMap) window.TenderMarketMap.destroy();
-          if (currentKey === '#tender-life-career-map' && window.TenderLifeCareerMap) window.TenderLifeCareerMap.destroy();
           currentView.remove();
           currentView = null;
         }
@@ -116,7 +97,6 @@
         if (currentKey !== key || !currentView) {
           if (currentView) {
             if (currentKey === '#education-market-map' && window.TenderMarketMap) window.TenderMarketMap.destroy();
-            if (currentKey === '#tender-life-career-map' && window.TenderLifeCareerMap) window.TenderLifeCareerMap.destroy();
             currentView.remove();
           }
           const holder = document.createElement('div');
@@ -127,10 +107,6 @@
           if (key === '#education-market-map') {
             await loadMarketScript();
             await window.TenderMarketMap.init(currentView);
-          }
-          if (key === '#tender-life-career-map') {
-            await loadLifeCareerMapScript();
-            await window.TenderLifeCareerMap.init(currentView);
           }
         }
         article.style.display = 'none';
