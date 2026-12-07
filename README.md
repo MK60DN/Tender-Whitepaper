@@ -2,7 +2,7 @@
 
 > **最新更新 / Latest update · 2026-12-07**
 >
-> 新增公开财务研究 [《三家公司，一本集团账：Tender PBC 如何把 2 亿元真正花对》](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#finance-accounting)：在研究志中新增独立导航页“财务核算”，位于“实施路线”之后；页面明确 PBC 本身就是 Tender Labs，Tender Education 与 Tender Life 才是业务子公司，APODEX/TANKA 是场景合作方；并区分 PBC 总池、待谈定分摊比例与 40/20/20/10/10 管理核算情景。 同时新增“相关产品”导航页，下含 [Tender Education](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#education-financials) 与 [Tender Life](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#tender-life)；Tender Education 按中国境内运营口径说明 4,000 万元 / 36 个月完整预算，覆盖团队、产品、实施、获客、设备、研究、合规和全国复制。
+> 新增公开财务研究 [《三家公司，一本集团账：Tender PBC 如何把 2 亿元真正花对》](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#finance-accounting)：在研究志中新增独立导航页“财务核算”，位于“实施路线”之后；页面明确 PBC 本身就是 Tender Labs，Tender Education 与 Tender Life 才是业务子公司，APODEX/TANKA 是场景合作方；并区分 PBC 总池、待谈定分摊比例与 40/20/20/10/10 管理核算情景。 同时新增“相关产品”导航页，下含 [Tender Education](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#education-financials) 与 [Tender Life](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#tender-life)；Tender Education 按中国境内运营口径说明 4,000 万元 / 36 个月完整预算，并新增 [中国地级市教育机构市场规模](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#education-market-size) 估算：核心 TAM 586—879 家、续费 ARR 0.91—1.37 亿元。
 >
 > **上一版更新 · 2026-12-05**
 >
@@ -25,6 +25,7 @@ Public reading, download and feedback site for the Tender × DAOQL living whitep
 - Finance page: https://mk60dn.github.io/Tender-Whitepaper/tender-research/#finance-accounting
 - Related products: https://mk60dn.github.io/Tender-Whitepaper/tender-research/#related-products
 - Tender Education article: https://mk60dn.github.io/Tender-Whitepaper/tender-research/#education-financials
+- China market sizing: https://mk60dn.github.io/Tender-Whitepaper/tender-research/#education-market-size
 - Version: v1.1 · 2026-11-06 · digital sovereignty + new digital economics
 - Markdown: content/Tender-DAOQL-Data-Water-Whitepaper-v1.1.md
 - PDF: assets/docs/Tender-DAOQL-Data-Water-Whitepaper-v1.1.pdf
