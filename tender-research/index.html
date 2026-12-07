@@ -27,38 +27,96 @@
     (() => {
       const root = document.getElementById('root');
       if (!root) return;
+      let loadedHtml = null;
       let loading = false;
+      let financePage = null;
+      let routingToFinance = false;
+      const inactiveClass = 'py-1 transition-colors whitespace-nowrap shrink-0 cursor-pointer border-b-2 text-stone-600 dark:text-stone-400 border-transparent hover:text-stone-950 dark:hover:text-stone-100';
+      const activeClass = 'py-1 transition-colors whitespace-nowrap shrink-0 cursor-pointer border-b-2 text-stone-950 dark:text-stone-50 border-[#ea4314]';
+      const findRoadmapButton = () => Array.from(document.querySelectorAll('nav button')).find((button) => button.textContent.trim() === '实施路线' || button.textContent.trim() === 'Roadmap');
       const findArticle = () => Array.from(document.querySelectorAll('article')).find((node) => node.textContent.includes('Tender 应该怎样真正落地') || node.textContent.includes('How Tender Should Actually Be Built'));
-      const loadArticle = async () => {
-        const article = findArticle();
-        if (!article || article.querySelector('#finance-accounting') || loading) return;
+      const loadFragment = async () => {
+        if (loadedHtml || loading) return loadedHtml;
         loading = true;
         try {
           const response = await fetch('./assets/finance-article.html');
           if (!response.ok) throw new Error(`finance article ${response.status}`);
-          const holder = document.createElement('div');
-          holder.innerHTML = await response.text();
-          if (holder.firstElementChild) article.appendChild(holder.firstElementChild);
+          loadedHtml = await response.text();
+          return loadedHtml;
         } catch (error) {
           console.error(error);
+          return null;
         } finally {
           loading = false;
         }
       };
-      let routingToFinance = false;
+      const clearFinanceView = () => {
+        if (financePage) { financePage.remove(); financePage = null; }
+        const article = findArticle();
+        if (article) article.style.display = '';
+        const financeButton = document.querySelector('[data-finance-nav]');
+        if (financeButton) financeButton.className = inactiveClass;
+      };
+      const showFinanceView = async () => {
+        const article = findArticle();
+        if (!article) return false;
+        const html = await loadFragment();
+        if (!html) return false;
+        if (!financePage) {
+          const holder = document.createElement('div');
+          holder.innerHTML = html;
+          financePage = holder.firstElementChild;
+          article.parentNode.insertBefore(financePage, article);
+        }
+        article.style.display = 'none';
+        const financeButton = document.querySelector('[data-finance-nav]');
+        const roadmapButton = findRoadmapButton();
+        if (financeButton) financeButton.className = activeClass;
+        if (roadmapButton) roadmapButton.className = inactiveClass;
+        return true;
+      };
       const openFinance = () => {
-        if (routingToFinance || location.hash !== '#finance-accounting' || findArticle()) return;
-        const roadmap = Array.from(document.querySelectorAll('nav button')).find((button) => button.textContent.trim() === '实施路线' || button.textContent.trim() === 'Roadmap');
+        if (routingToFinance) return;
+        const article = findArticle();
+        if (article) {
+          history.replaceState(null, '', '#finance-accounting');
+          showFinanceView();
+          return;
+        }
+        const roadmap = findRoadmapButton();
         if (!roadmap) return;
         routingToFinance = true;
         roadmap.click();
-        setTimeout(async () => { await loadArticle(); document.getElementById('finance-accounting')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); routingToFinance = false; }, 180);
+        setTimeout(async () => {
+          history.replaceState(null, '', '#finance-accounting');
+          await showFinanceView();
+          routingToFinance = false;
+        }, 180);
       };
-      const install = () => { openFinance(); loadArticle(); };
-      new MutationObserver(install).observe(root, { childList: true, subtree: true });
-      window.addEventListener('hashchange', () => setTimeout(install, 120));
-      document.addEventListener('DOMContentLoaded', install);
-      setTimeout(install, 250);
+      const installNav = () => {
+        const nav = document.querySelector('nav');
+        const roadmap = findRoadmapButton();
+        if (!nav || !roadmap || nav.querySelector('[data-finance-nav]')) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.dataset.financeNav = 'true';
+        button.textContent = document.documentElement.lang === 'en' ? 'Financials' : '财务核算';
+        button.className = inactiveClass;
+        button.addEventListener('click', openFinance);
+        roadmap.after(button);
+      };
+      const route = () => {
+        installNav();
+        if (location.hash === '#finance-accounting') {
+          openFinance();
+        } else {
+          clearFinanceView();
+        }
+      };
+      new MutationObserver(route).observe(root, { childList: true, subtree: true });
+      window.addEventListener('hashchange', () => setTimeout(route, 120));
+      document.addEventListener('DOMContentLoaded', route);
+      setTimeout(route, 250);
     })();
   </script>
 </body>
