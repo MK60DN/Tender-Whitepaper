@@ -14,6 +14,9 @@
 - 市场地图：337 个城市市场观察单元全部上图，支持按 293 个地级市、333 个地级行政单元与 4 个直辖市切换；147 条机构记录（146 条公开官网 + 1 条项目样本）均带来源链接与证据级别，未核验城市不生成机构名称。
 - 竞对文章：[学生状态的入口：教育数据平台与心理测评竞对分析](#education-competitive-landscape)。
 - Tender Life 竞对文章：[不是陪你聊，而是帮你把生活选择走成证据](#tender-life-competitive-landscape)：把通用 AI 与职业/学习平台列为两条主竞对轴，解释 Tender Life 的个人状态、行动闭环和可携带证据。
+- Tender Life 财务：[5,300 万元如何把职业世界做成生意](#tender-life-financials)。
+- Tender Life 市场：[职业规划不是一次测试，而是一条长期决策链](#tender-life-market-size)。
+- Tender Life 地图：[12 个职业世界与可通关路径](#tender-life-career-map)。
 - 特性：中英切换、完整导读/精要总纲、深浅色主题、原卷 PDF 预览。
 - 构建：由 AI Studio React/Vite 导出包编译为静态站点，使用相对资源路径，可部署在 GitHub Pages 子目录。
 - 入口：https://mk60dn.github.io/Tender-Whitepaper/tender-research/
