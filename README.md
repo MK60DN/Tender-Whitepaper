@@ -2,7 +2,7 @@
 
 > **最新更新 / Latest update · 2026-12-07**
 >
-> 新增公开财务研究 [《三家公司，一本集团账：Tender PBC 如何把 2 亿元真正花对》](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#finance-accounting)：在研究志中新增独立导航页“财务核算”，位于“实施路线”之后；页面明确 PBC 本身就是 Tender Labs，Tender Education 与 Tender Life 才是业务子公司，APODEX/TANKA 是场景合作方；并区分 PBC 总池、待谈定分摊比例与 40/20/20/10/10 管理核算情景。 同时新增“相关产品”导航页，下含 [Tender Education](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#education-financials) 与 [Tender Life](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#tender-life)；Tender Education 已发布 4,000 万元详细财务成本、100 人机构单位经济、机构市场策略长文，以及 34 个责任席位与 8—12 人最小启动配置。
+> 新增公开财务研究 [《三家公司，一本集团账：Tender PBC 如何把 2 亿元真正花对》](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#finance-accounting)：在研究志中新增独立导航页“财务核算”，位于“实施路线”之后；页面明确 PBC 本身就是 Tender Labs，Tender Education 与 Tender Life 才是业务子公司，APODEX/TANKA 是场景合作方；并区分 PBC 总池、待谈定分摊比例与 40/20/20/10/10 管理核算情景。 同时新增“相关产品”导航页，下含 [Tender Education](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#education-financials) 与 [Tender Life](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#tender-life)；Tender Education 已发布 4,000 万元详细财务成本、100 人机构单位经济与机构市场策略长文。
 >
 > **上一版更新 · 2026-12-05**
 >
