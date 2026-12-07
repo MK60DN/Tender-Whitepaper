@@ -1,0 +1,3393 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-07",
+    "total": 337,
+    "corePrefectureCities": 293,
+    "expandedPrefectureUnits": 333,
+    "municipalities": 4,
+    "coordinateSource": {
+      "name": "qfz9527/city-geo",
+      "url": "https://github.com/qfz9527/city-geo",
+      "license": "Mulan PSL v2",
+      "upstream": "Administrative-divisions-of-China + Baidu Maps",
+      "note": "城市中心近似坐标，用于市场地图点位，不作为地理边界依据"
+    },
+    "unitEconomics": {
+      "firstYearContractWan": 21.59,
+      "renewalArrWan": 15.6,
+      "planningContributionWan": 10.0
+    }
+  },
+  "cities": [
+    {
+      "id": "city-001",
+      "name": "北京",
+      "fullName": "北京市",
+      "province": "北京市",
+      "level": "municipality",
+      "marketTier": "S",
+      "lat": 39.91092,
+      "lng": 116.41338
+    },
+    {
+      "id": "city-002",
+      "name": "天津",
+      "fullName": "天津市",
+      "province": "天津市",
+      "level": "municipality",
+      "marketTier": "S",
+      "lat": 39.09367,
+      "lng": 117.20952
+    },
+    {
+      "id": "city-003",
+      "name": "石家庄",
+      "fullName": "石家庄市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 38.0521,
+      "lng": 114.46902
+    },
+    {
+      "id": "city-004",
+      "name": "唐山",
+      "fullName": "唐山市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 39.63658,
+      "lng": 118.18646
+    },
+    {
+      "id": "city-005",
+      "name": "秦皇岛",
+      "fullName": "秦皇岛市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 39.94175,
+      "lng": 119.60853
+    },
+    {
+      "id": "city-006",
+      "name": "邯郸",
+      "fullName": "邯郸市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.63126,
+      "lng": 114.54563
+    },
+    {
+      "id": "city-007",
+      "name": "邢台",
+      "fullName": "邢台市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.07717,
+      "lng": 115.03166
+    },
+    {
+      "id": "city-008",
+      "name": "保定",
+      "fullName": "保定市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 38.87999,
+      "lng": 115.47146
+    },
+    {
+      "id": "city-009",
+      "name": "张家口",
+      "fullName": "张家口市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 40.77324,
+      "lng": 114.89257
+    },
+    {
+      "id": "city-010",
+      "name": "承德",
+      "fullName": "承德市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 40.95786,
+      "lng": 117.9694
+    },
+    {
+      "id": "city-011",
+      "name": "沧州",
+      "fullName": "沧州市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 38.31022,
+      "lng": 116.84558
+    },
+    {
+      "id": "city-012",
+      "name": "廊坊",
+      "fullName": "廊坊市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 39.54337,
+      "lng": 116.69058
+    },
+    {
+      "id": "city-013",
+      "name": "衡水",
+      "fullName": "衡水市",
+      "province": "河北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.74519,
+      "lng": 115.67541
+    },
+    {
+      "id": "city-014",
+      "name": "太原",
+      "fullName": "太原市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 37.87699,
+      "lng": 112.55639
+    },
+    {
+      "id": "city-015",
+      "name": "大同",
+      "fullName": "大同市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 40.08247,
+      "lng": 113.30644
+    },
+    {
+      "id": "city-016",
+      "name": "阳泉",
+      "fullName": "阳泉市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.86236,
+      "lng": 113.58762
+    },
+    {
+      "id": "city-017",
+      "name": "长治",
+      "fullName": "长治市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.20127,
+      "lng": 113.12256
+    },
+    {
+      "id": "city-018",
+      "name": "晋城",
+      "fullName": "晋城市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.49628,
+      "lng": 112.85858
+    },
+    {
+      "id": "city-019",
+      "name": "朔州",
+      "fullName": "朔州市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 39.33711,
+      "lng": 112.43937
+    },
+    {
+      "id": "city-020",
+      "name": "晋中",
+      "fullName": "晋中市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.69284,
+      "lng": 112.75959
+    },
+    {
+      "id": "city-021",
+      "name": "运城",
+      "fullName": "运城市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.03271,
+      "lng": 111.01339
+    },
+    {
+      "id": "city-022",
+      "name": "忻州",
+      "fullName": "忻州市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 38.42238,
+      "lng": 112.74062
+    },
+    {
+      "id": "city-023",
+      "name": "临汾",
+      "fullName": "临汾市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.09374,
+      "lng": 111.52553
+    },
+    {
+      "id": "city-024",
+      "name": "吕梁",
+      "fullName": "吕梁市",
+      "province": "山西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.5245,
+      "lng": 111.15045
+    },
+    {
+      "id": "city-025",
+      "name": "呼和浩特",
+      "fullName": "呼和浩特市",
+      "province": "内蒙古自治区",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 40.84842,
+      "lng": 111.75551
+    },
+    {
+      "id": "city-026",
+      "name": "包头",
+      "fullName": "包头市",
+      "province": "内蒙古自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 40.66293,
+      "lng": 109.84654
+    },
+    {
+      "id": "city-027",
+      "name": "乌海",
+      "fullName": "乌海市",
+      "province": "内蒙古自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 39.66201,
+      "lng": 106.80039
+    },
+    {
+      "id": "city-028",
+      "name": "赤峰",
+      "fullName": "赤峰市",
+      "province": "内蒙古自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 42.26169,
+      "lng": 118.89552
+    },
+    {
+      "id": "city-029",
+      "name": "通辽",
+      "fullName": "通辽市",
+      "province": "内蒙古自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 43.65798,
+      "lng": 122.25052
+    },
+    {
+      "id": "city-030",
+      "name": "鄂尔多斯",
+      "fullName": "鄂尔多斯市",
+      "province": "内蒙古自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 39.61448,
+      "lng": 109.78744
+    },
+    {
+      "id": "city-031",
+      "name": "呼伦贝尔",
+      "fullName": "呼伦贝尔市",
+      "province": "内蒙古自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 49.21845,
+      "lng": 119.77237
+    },
+    {
+      "id": "city-032",
+      "name": "巴彦淖尔",
+      "fullName": "巴彦淖尔市",
+      "province": "内蒙古自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 40.74936,
+      "lng": 107.3944
+    },
+    {
+      "id": "city-033",
+      "name": "乌兰察布",
+      "fullName": "乌兰察布市",
+      "province": "内蒙古自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 41.00075,
+      "lng": 113.13947
+    },
+    {
+      "id": "city-034",
+      "name": "兴安",
+      "fullName": "兴安盟",
+      "province": "内蒙古自治区",
+      "level": "league",
+      "marketTier": "B",
+      "lat": 46.08846,
+      "lng": 122.04436
+    },
+    {
+      "id": "city-035",
+      "name": "锡林郭勒",
+      "fullName": "锡林郭勒盟",
+      "province": "内蒙古自治区",
+      "level": "league",
+      "marketTier": "B",
+      "lat": 43.93942,
+      "lng": 116.05439
+    },
+    {
+      "id": "city-036",
+      "name": "阿拉善",
+      "fullName": "阿拉善盟",
+      "province": "内蒙古自治区",
+      "level": "league",
+      "marketTier": "B",
+      "lat": 38.85828,
+      "lng": 105.73538
+    },
+    {
+      "id": "city-037",
+      "name": "沈阳",
+      "fullName": "沈阳市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 41.68383,
+      "lng": 123.4711
+    },
+    {
+      "id": "city-038",
+      "name": "大连",
+      "fullName": "大连市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 38.91895,
+      "lng": 121.62163
+    },
+    {
+      "id": "city-039",
+      "name": "鞍山",
+      "fullName": "鞍山市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 41.11505,
+      "lng": 123.00137
+    },
+    {
+      "id": "city-040",
+      "name": "抚顺",
+      "fullName": "抚顺市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 41.88597,
+      "lng": 123.96437
+    },
+    {
+      "id": "city-041",
+      "name": "本溪",
+      "fullName": "本溪市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 41.49292,
+      "lng": 123.69251
+    },
+    {
+      "id": "city-042",
+      "name": "丹东",
+      "fullName": "丹东市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 40.00641,
+      "lng": 124.36155
+    },
+    {
+      "id": "city-043",
+      "name": "锦州",
+      "fullName": "锦州市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 41.10093,
+      "lng": 121.1326
+    },
+    {
+      "id": "city-044",
+      "name": "营口",
+      "fullName": "营口市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 40.67314,
+      "lng": 122.24157
+    },
+    {
+      "id": "city-045",
+      "name": "阜新",
+      "fullName": "阜新市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 42.02802,
+      "lng": 121.67641
+    },
+    {
+      "id": "city-046",
+      "name": "辽阳",
+      "fullName": "辽阳市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 41.27416,
+      "lng": 123.24337
+    },
+    {
+      "id": "city-047",
+      "name": "盘锦",
+      "fullName": "盘锦市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 41.12588,
+      "lng": 122.07749
+    },
+    {
+      "id": "city-048",
+      "name": "铁岭",
+      "fullName": "铁岭市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 42.22995,
+      "lng": 123.73237
+    },
+    {
+      "id": "city-049",
+      "name": "朝阳",
+      "fullName": "朝阳市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 41.57982,
+      "lng": 120.4575
+    },
+    {
+      "id": "city-050",
+      "name": "葫芦岛",
+      "fullName": "葫芦岛市",
+      "province": "辽宁省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 40.71736,
+      "lng": 120.8434
+    },
+    {
+      "id": "city-051",
+      "name": "长春",
+      "fullName": "长春市",
+      "province": "吉林省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 43.82195,
+      "lng": 125.3306
+    },
+    {
+      "id": "city-052",
+      "name": "吉林",
+      "fullName": "吉林市",
+      "province": "吉林省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 43.84357,
+      "lng": 126.55563
+    },
+    {
+      "id": "city-053",
+      "name": "四平",
+      "fullName": "四平市",
+      "province": "吉林省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 43.17199,
+      "lng": 124.35648
+    },
+    {
+      "id": "city-054",
+      "name": "辽源",
+      "fullName": "辽源市",
+      "province": "吉林省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 42.89406,
+      "lng": 125.15043
+    },
+    {
+      "id": "city-055",
+      "name": "通化",
+      "fullName": "通化市",
+      "province": "吉林省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 41.73382,
+      "lng": 125.94661
+    },
+    {
+      "id": "city-056",
+      "name": "白山",
+      "fullName": "白山市",
+      "province": "吉林省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 41.93963,
+      "lng": 126.42963
+    },
+    {
+      "id": "city-057",
+      "name": "松原",
+      "fullName": "松原市",
+      "province": "吉林省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 45.1474,
+      "lng": 124.83148
+    },
+    {
+      "id": "city-058",
+      "name": "白城",
+      "fullName": "白城市",
+      "province": "吉林省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 45.6255,
+      "lng": 122.84559
+    },
+    {
+      "id": "city-059",
+      "name": "延边朝鲜族",
+      "fullName": "延边朝鲜族自治州",
+      "province": "吉林省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 42.91574,
+      "lng": 129.47738
+    },
+    {
+      "id": "city-060",
+      "name": "哈尔滨",
+      "fullName": "哈尔滨市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 45.80883,
+      "lng": 126.54162
+    },
+    {
+      "id": "city-061",
+      "name": "齐齐哈尔",
+      "fullName": "齐齐哈尔市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 47.35998,
+      "lng": 123.92457
+    },
+    {
+      "id": "city-062",
+      "name": "鸡西",
+      "fullName": "鸡西市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 45.30087,
+      "lng": 130.97562
+    },
+    {
+      "id": "city-063",
+      "name": "鹤岗",
+      "fullName": "鹤岗市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 47.35606,
+      "lng": 130.30443
+    },
+    {
+      "id": "city-064",
+      "name": "双鸭山",
+      "fullName": "双鸭山市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 46.65319,
+      "lng": 131.16534
+    },
+    {
+      "id": "city-065",
+      "name": "大庆",
+      "fullName": "大庆市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 46.59363,
+      "lng": 125.10866
+    },
+    {
+      "id": "city-066",
+      "name": "伊春",
+      "fullName": "伊春市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 47.73332,
+      "lng": 128.84755
+    },
+    {
+      "id": "city-067",
+      "name": "佳木斯",
+      "fullName": "佳木斯市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 46.80569,
+      "lng": 130.32736
+    },
+    {
+      "id": "city-068",
+      "name": "七台河",
+      "fullName": "七台河市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 45.7763,
+      "lng": 131.01154
+    },
+    {
+      "id": "city-069",
+      "name": "牡丹江",
+      "fullName": "牡丹江市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 44.55625,
+      "lng": 129.63954
+    },
+    {
+      "id": "city-070",
+      "name": "黑河",
+      "fullName": "黑河市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 50.25127,
+      "lng": 127.53549
+    },
+    {
+      "id": "city-071",
+      "name": "绥化",
+      "fullName": "绥化市",
+      "province": "黑龙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 46.66003,
+      "lng": 126.97536
+    },
+    {
+      "id": "city-072",
+      "name": "大兴安岭",
+      "fullName": "大兴安岭地区",
+      "province": "黑龙江省",
+      "level": "prefecture",
+      "marketTier": "B",
+      "lat": 50.42003,
+      "lng": 124.15293
+    },
+    {
+      "id": "city-073",
+      "name": "上海",
+      "fullName": "上海市",
+      "province": "上海市",
+      "level": "municipality",
+      "marketTier": "S",
+      "lat": 31.23593,
+      "lng": 121.48054
+    },
+    {
+      "id": "city-074",
+      "name": "南京",
+      "fullName": "南京市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "S",
+      "lat": 32.06465,
+      "lng": 118.80242
+    },
+    {
+      "id": "city-075",
+      "name": "无锡",
+      "fullName": "无锡市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.49881,
+      "lng": 120.31858
+    },
+    {
+      "id": "city-076",
+      "name": "徐州",
+      "fullName": "徐州市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.21267,
+      "lng": 117.29058
+    },
+    {
+      "id": "city-077",
+      "name": "常州",
+      "fullName": "常州市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.8158,
+      "lng": 119.98148
+    },
+    {
+      "id": "city-078",
+      "name": "苏州",
+      "fullName": "苏州市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "S",
+      "lat": 31.30356,
+      "lng": 120.59241
+    },
+    {
+      "id": "city-079",
+      "name": "南通",
+      "fullName": "南通市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.98655,
+      "lng": 120.90159
+    },
+    {
+      "id": "city-080",
+      "name": "连云港",
+      "fullName": "连云港市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.60225,
+      "lng": 119.22862
+    },
+    {
+      "id": "city-081",
+      "name": "淮安",
+      "fullName": "淮安市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.6163,
+      "lng": 119.02148
+    },
+    {
+      "id": "city-082",
+      "name": "盐城",
+      "fullName": "盐城市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.3551,
+      "lng": 120.16754
+    },
+    {
+      "id": "city-083",
+      "name": "扬州",
+      "fullName": "扬州市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.40068,
+      "lng": 119.41942
+    },
+    {
+      "id": "city-084",
+      "name": "镇江",
+      "fullName": "镇江市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.19472,
+      "lng": 119.43049
+    },
+    {
+      "id": "city-085",
+      "name": "泰州",
+      "fullName": "泰州市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.46068,
+      "lng": 119.92957
+    },
+    {
+      "id": "city-086",
+      "name": "宿迁",
+      "fullName": "宿迁市",
+      "province": "江苏省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.96775,
+      "lng": 118.28157
+    },
+    {
+      "id": "city-087",
+      "name": "杭州",
+      "fullName": "杭州市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "S",
+      "lat": 30.25308,
+      "lng": 120.21551
+    },
+    {
+      "id": "city-088",
+      "name": "宁波",
+      "fullName": "宁波市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.86603,
+      "lng": 121.62857
+    },
+    {
+      "id": "city-089",
+      "name": "温州",
+      "fullName": "温州市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 28.00109,
+      "lng": 120.70648
+    },
+    {
+      "id": "city-090",
+      "name": "嘉兴",
+      "fullName": "嘉兴市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.75097,
+      "lng": 120.76355
+    },
+    {
+      "id": "city-091",
+      "name": "湖州",
+      "fullName": "湖州市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.89896,
+      "lng": 120.09452
+    },
+    {
+      "id": "city-092",
+      "name": "绍兴",
+      "fullName": "绍兴市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.03637,
+      "lng": 120.58548
+    },
+    {
+      "id": "city-093",
+      "name": "金华",
+      "fullName": "金华市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.08464,
+      "lng": 119.65344
+    },
+    {
+      "id": "city-094",
+      "name": "衢州",
+      "fullName": "衢州市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 28.97555,
+      "lng": 118.8666
+    },
+    {
+      "id": "city-095",
+      "name": "舟山",
+      "fullName": "舟山市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.99091,
+      "lng": 122.21356
+    },
+    {
+      "id": "city-096",
+      "name": "台州",
+      "fullName": "台州市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 28.66219,
+      "lng": 121.42743
+    },
+    {
+      "id": "city-097",
+      "name": "丽水",
+      "fullName": "丽水市",
+      "province": "浙江省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 28.47328,
+      "lng": 119.92957
+    },
+    {
+      "id": "city-098",
+      "name": "合肥",
+      "fullName": "合肥市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 31.82658,
+      "lng": 117.23344
+    },
+    {
+      "id": "city-099",
+      "name": "芜湖",
+      "fullName": "芜湖市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.35854,
+      "lng": 118.43943
+    },
+    {
+      "id": "city-100",
+      "name": "蚌埠",
+      "fullName": "蚌埠市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.92152,
+      "lng": 117.39551
+    },
+    {
+      "id": "city-101",
+      "name": "淮南",
+      "fullName": "淮南市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.63185,
+      "lng": 117.00639
+    },
+    {
+      "id": "city-102",
+      "name": "马鞍山",
+      "fullName": "马鞍山市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.67627,
+      "lng": 118.51358
+    },
+    {
+      "id": "city-103",
+      "name": "淮北",
+      "fullName": "淮北市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.96166,
+      "lng": 116.80454
+    },
+    {
+      "id": "city-104",
+      "name": "铜陵",
+      "fullName": "铜陵市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.95123,
+      "lng": 117.81848
+    },
+    {
+      "id": "city-105",
+      "name": "安庆",
+      "fullName": "安庆市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.53096,
+      "lng": 117.0636
+    },
+    {
+      "id": "city-106",
+      "name": "黄山",
+      "fullName": "黄山市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.72189,
+      "lng": 118.34544
+    },
+    {
+      "id": "city-107",
+      "name": "滁州",
+      "fullName": "滁州市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.26127,
+      "lng": 118.33941
+    },
+    {
+      "id": "city-108",
+      "name": "阜阳",
+      "fullName": "阜阳市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.89606,
+      "lng": 115.82044
+    },
+    {
+      "id": "city-109",
+      "name": "宿州",
+      "fullName": "宿州市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.6521,
+      "lng": 116.97054
+    },
+    {
+      "id": "city-110",
+      "name": "六安",
+      "fullName": "六安市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.74145,
+      "lng": 116.52641
+    },
+    {
+      "id": "city-111",
+      "name": "亳州",
+      "fullName": "亳州市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.85064,
+      "lng": 115.78446
+    },
+    {
+      "id": "city-112",
+      "name": "池州",
+      "fullName": "池州市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.67088,
+      "lng": 117.49842
+    },
+    {
+      "id": "city-113",
+      "name": "宣城",
+      "fullName": "宣城市",
+      "province": "安徽省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.9466,
+      "lng": 118.76553
+    },
+    {
+      "id": "city-114",
+      "name": "福州",
+      "fullName": "福州市",
+      "province": "福建省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 26.08043,
+      "lng": 119.30347
+    },
+    {
+      "id": "city-115",
+      "name": "厦门",
+      "fullName": "厦门市",
+      "province": "福建省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 24.48541,
+      "lng": 118.09644
+    },
+    {
+      "id": "city-116",
+      "name": "莆田",
+      "fullName": "莆田市",
+      "province": "福建省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 25.45987,
+      "lng": 119.01452
+    },
+    {
+      "id": "city-117",
+      "name": "三明",
+      "fullName": "三明市",
+      "province": "福建省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 26.26974,
+      "lng": 117.64552
+    },
+    {
+      "id": "city-118",
+      "name": "泉州",
+      "fullName": "泉州市",
+      "province": "福建省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 24.87995,
+      "lng": 118.68245
+    },
+    {
+      "id": "city-119",
+      "name": "漳州",
+      "fullName": "漳州市",
+      "province": "福建省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 24.51893,
+      "lng": 117.65358
+    },
+    {
+      "id": "city-120",
+      "name": "南平",
+      "fullName": "南平市",
+      "province": "福建省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 26.64777,
+      "lng": 118.18437
+    },
+    {
+      "id": "city-121",
+      "name": "龙岩",
+      "fullName": "龙岩市",
+      "province": "福建省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 25.08122,
+      "lng": 117.02345
+    },
+    {
+      "id": "city-122",
+      "name": "宁德",
+      "fullName": "宁德市",
+      "province": "福建省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 26.67224,
+      "lng": 119.55451
+    },
+    {
+      "id": "city-123",
+      "name": "南昌",
+      "fullName": "南昌市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 28.68946,
+      "lng": 115.86459
+    },
+    {
+      "id": "city-124",
+      "name": "景德镇",
+      "fullName": "景德镇市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.27425,
+      "lng": 117.18458
+    },
+    {
+      "id": "city-125",
+      "name": "萍乡",
+      "fullName": "萍乡市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.62839,
+      "lng": 113.8615
+    },
+    {
+      "id": "city-126",
+      "name": "九江",
+      "fullName": "九江市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.71134,
+      "lng": 116.00753
+    },
+    {
+      "id": "city-127",
+      "name": "新余",
+      "fullName": "新余市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.82358,
+      "lng": 114.92353
+    },
+    {
+      "id": "city-128",
+      "name": "鹰潭",
+      "fullName": "鹰潭市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 28.26579,
+      "lng": 117.07558
+    },
+    {
+      "id": "city-129",
+      "name": "赣州",
+      "fullName": "赣州市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 25.83518,
+      "lng": 114.9405
+    },
+    {
+      "id": "city-130",
+      "name": "吉安",
+      "fullName": "吉安市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.11973,
+      "lng": 115.00051
+    },
+    {
+      "id": "city-131",
+      "name": "宜春",
+      "fullName": "宜春市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.82086,
+      "lng": 114.42356
+    },
+    {
+      "id": "city-132",
+      "name": "抚州",
+      "fullName": "抚州市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.95489,
+      "lng": 116.36454
+    },
+    {
+      "id": "city-133",
+      "name": "上饶",
+      "fullName": "上饶市",
+      "province": "江西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 28.46063,
+      "lng": 117.94946
+    },
+    {
+      "id": "city-134",
+      "name": "济南",
+      "fullName": "济南市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 36.65655,
+      "lng": 117.1264
+    },
+    {
+      "id": "city-135",
+      "name": "青岛",
+      "fullName": "青岛市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 36.07223,
+      "lng": 120.38946
+    },
+    {
+      "id": "city-136",
+      "name": "淄博",
+      "fullName": "淄博市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.81909,
+      "lng": 118.06145
+    },
+    {
+      "id": "city-137",
+      "name": "枣庄",
+      "fullName": "枣庄市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.81599,
+      "lng": 117.33054
+    },
+    {
+      "id": "city-138",
+      "name": "东营",
+      "fullName": "东营市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.43964,
+      "lng": 118.68138
+    },
+    {
+      "id": "city-139",
+      "name": "烟台",
+      "fullName": "烟台市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.47004,
+      "lng": 121.45442
+    },
+    {
+      "id": "city-140",
+      "name": "潍坊",
+      "fullName": "潍坊市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.71265,
+      "lng": 119.16838
+    },
+    {
+      "id": "city-141",
+      "name": "济宁",
+      "fullName": "济宁市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.42018,
+      "lng": 116.59361
+    },
+    {
+      "id": "city-142",
+      "name": "泰安",
+      "fullName": "泰安市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.20586,
+      "lng": 117.09449
+    },
+    {
+      "id": "city-143",
+      "name": "威海",
+      "fullName": "威海市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.51643,
+      "lng": 122.12754
+    },
+    {
+      "id": "city-144",
+      "name": "日照",
+      "fullName": "日照市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.42284,
+      "lng": 119.53342
+    },
+    {
+      "id": "city-145",
+      "name": "临沂",
+      "fullName": "临沂市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.11067,
+      "lng": 118.36353
+    },
+    {
+      "id": "city-146",
+      "name": "德州",
+      "fullName": "德州市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.44131,
+      "lng": 116.36556
+    },
+    {
+      "id": "city-147",
+      "name": "聊城",
+      "fullName": "聊城市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.46276,
+      "lng": 115.99159
+    },
+    {
+      "id": "city-148",
+      "name": "滨州",
+      "fullName": "滨州市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.3882,
+      "lng": 117.9774
+    },
+    {
+      "id": "city-149",
+      "name": "菏泽",
+      "fullName": "菏泽市",
+      "province": "山东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.23941,
+      "lng": 115.48755
+    },
+    {
+      "id": "city-150",
+      "name": "郑州",
+      "fullName": "郑州市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 34.75344,
+      "lng": 113.63142
+    },
+    {
+      "id": "city-151",
+      "name": "开封",
+      "fullName": "开封市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.80289,
+      "lng": 114.31459
+    },
+    {
+      "id": "city-152",
+      "name": "洛阳",
+      "fullName": "洛阳市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.62426,
+      "lng": 112.45942
+    },
+    {
+      "id": "city-153",
+      "name": "平顶山",
+      "fullName": "平顶山市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.77205,
+      "lng": 113.19953
+    },
+    {
+      "id": "city-154",
+      "name": "安阳",
+      "fullName": "安阳市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.10594,
+      "lng": 114.3995
+    },
+    {
+      "id": "city-155",
+      "name": "鹤壁",
+      "fullName": "鹤壁市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.75236,
+      "lng": 114.30359
+    },
+    {
+      "id": "city-156",
+      "name": "新乡",
+      "fullName": "新乡市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.30964,
+      "lng": 113.9336
+    },
+    {
+      "id": "city-157",
+      "name": "焦作",
+      "fullName": "焦作市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.22096,
+      "lng": 113.24855
+    },
+    {
+      "id": "city-158",
+      "name": "濮阳",
+      "fullName": "濮阳市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.76759,
+      "lng": 115.0356
+    },
+    {
+      "id": "city-159",
+      "name": "许昌",
+      "fullName": "许昌市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.04143,
+      "lng": 113.85848
+    },
+    {
+      "id": "city-160",
+      "name": "漯河",
+      "fullName": "漯河市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.58771,
+      "lng": 114.02342
+    },
+    {
+      "id": "city-161",
+      "name": "三门峡",
+      "fullName": "三门峡市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.77833,
+      "lng": 111.20653
+    },
+    {
+      "id": "city-162",
+      "name": "南阳",
+      "fullName": "南阳市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.99656,
+      "lng": 112.5345
+    },
+    {
+      "id": "city-163",
+      "name": "商丘",
+      "fullName": "商丘市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.4202,
+      "lng": 115.66245
+    },
+    {
+      "id": "city-164",
+      "name": "信阳",
+      "fullName": "信阳市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.15301,
+      "lng": 114.09748
+    },
+    {
+      "id": "city-165",
+      "name": "周口",
+      "fullName": "周口市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.63183,
+      "lng": 114.70348
+    },
+    {
+      "id": "city-166",
+      "name": "驻马店",
+      "fullName": "驻马店市",
+      "province": "河南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.01784,
+      "lng": 114.02847
+    },
+    {
+      "id": "city-167",
+      "name": "武汉",
+      "fullName": "武汉市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "S",
+      "lat": 30.59847,
+      "lng": 114.31158
+    },
+    {
+      "id": "city-168",
+      "name": "黄石",
+      "fullName": "黄石市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.20521,
+      "lng": 115.04553
+    },
+    {
+      "id": "city-169",
+      "name": "十堰",
+      "fullName": "十堰市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.63506,
+      "lng": 110.80453
+    },
+    {
+      "id": "city-170",
+      "name": "宜昌",
+      "fullName": "宜昌市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.69745,
+      "lng": 111.29255
+    },
+    {
+      "id": "city-171",
+      "name": "襄阳",
+      "fullName": "襄阳市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.0148,
+      "lng": 112.12854
+    },
+    {
+      "id": "city-172",
+      "name": "鄂州",
+      "fullName": "鄂州市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.39657,
+      "lng": 114.90161
+    },
+    {
+      "id": "city-173",
+      "name": "荆门",
+      "fullName": "荆门市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.04173,
+      "lng": 112.20639
+    },
+    {
+      "id": "city-174",
+      "name": "孝感",
+      "fullName": "孝感市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.93069,
+      "lng": 113.92251
+    },
+    {
+      "id": "city-175",
+      "name": "荆州",
+      "fullName": "荆州市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.34084,
+      "lng": 112.24552
+    },
+    {
+      "id": "city-176",
+      "name": "黄冈",
+      "fullName": "黄冈市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.45936,
+      "lng": 114.87849
+    },
+    {
+      "id": "city-177",
+      "name": "咸宁",
+      "fullName": "咸宁市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.84706,
+      "lng": 114.32852
+    },
+    {
+      "id": "city-178",
+      "name": "随州",
+      "fullName": "随州市",
+      "province": "湖北省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.69652,
+      "lng": 113.38945
+    },
+    {
+      "id": "city-179",
+      "name": "恩施土家族苗族",
+      "fullName": "恩施土家族苗族自治州",
+      "province": "湖北省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 30.27794,
+      "lng": 109.49459
+    },
+    {
+      "id": "city-180",
+      "name": "长沙",
+      "fullName": "长沙市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 28.23489,
+      "lng": 112.94547
+    },
+    {
+      "id": "city-181",
+      "name": "株洲",
+      "fullName": "株洲市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.83357,
+      "lng": 113.14047
+    },
+    {
+      "id": "city-182",
+      "name": "湘潭",
+      "fullName": "湘潭市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.8357,
+      "lng": 112.95046
+    },
+    {
+      "id": "city-183",
+      "name": "衡阳",
+      "fullName": "衡阳市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 26.89958,
+      "lng": 112.57845
+    },
+    {
+      "id": "city-184",
+      "name": "邵阳",
+      "fullName": "邵阳市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.24527,
+      "lng": 111.47443
+    },
+    {
+      "id": "city-185",
+      "name": "岳阳",
+      "fullName": "岳阳市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.36318,
+      "lng": 113.13549
+    },
+    {
+      "id": "city-186",
+      "name": "常德",
+      "fullName": "常德市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.03775,
+      "lng": 111.70545
+    },
+    {
+      "id": "city-187",
+      "name": "张家界",
+      "fullName": "张家界市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.12282,
+      "lng": 110.48553
+    },
+    {
+      "id": "city-188",
+      "name": "益阳",
+      "fullName": "益阳市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 28.55971,
+      "lng": 112.36152
+    },
+    {
+      "id": "city-189",
+      "name": "郴州",
+      "fullName": "郴州市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 25.77668,
+      "lng": 113.02146
+    },
+    {
+      "id": "city-190",
+      "name": "永州",
+      "fullName": "永州市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 26.42586,
+      "lng": 111.61946
+    },
+    {
+      "id": "city-191",
+      "name": "怀化",
+      "fullName": "怀化市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.57516,
+      "lng": 110.00851
+    },
+    {
+      "id": "city-192",
+      "name": "娄底",
+      "fullName": "娄底市",
+      "province": "湖南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.70321,
+      "lng": 112.0015
+    },
+    {
+      "id": "city-193",
+      "name": "湘西土家族苗族",
+      "fullName": "湘西土家族苗族自治州",
+      "province": "湖南省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 28.31737,
+      "lng": 109.74558
+    },
+    {
+      "id": "city-194",
+      "name": "广州",
+      "fullName": "广州市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "S",
+      "lat": 23.13534,
+      "lng": 113.27143
+    },
+    {
+      "id": "city-195",
+      "name": "韶关",
+      "fullName": "韶关市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 24.81588,
+      "lng": 113.60353
+    },
+    {
+      "id": "city-196",
+      "name": "深圳",
+      "fullName": "深圳市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "S",
+      "lat": 22.54846,
+      "lng": 114.06455
+    },
+    {
+      "id": "city-197",
+      "name": "珠海",
+      "fullName": "珠海市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 22.27656,
+      "lng": 113.58255
+    },
+    {
+      "id": "city-198",
+      "name": "汕头",
+      "fullName": "汕头市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.35909,
+      "lng": 116.68853
+    },
+    {
+      "id": "city-199",
+      "name": "佛山",
+      "fullName": "佛山市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.02776,
+      "lng": 113.12851
+    },
+    {
+      "id": "city-200",
+      "name": "江门",
+      "fullName": "江门市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 22.5846,
+      "lng": 113.08856
+    },
+    {
+      "id": "city-201",
+      "name": "湛江",
+      "fullName": "湛江市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 21.27672,
+      "lng": 110.36555
+    },
+    {
+      "id": "city-202",
+      "name": "茂名",
+      "fullName": "茂名市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 21.66906,
+      "lng": 110.93154
+    },
+    {
+      "id": "city-203",
+      "name": "肇庆",
+      "fullName": "肇庆市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.05289,
+      "lng": 112.47149
+    },
+    {
+      "id": "city-204",
+      "name": "惠州",
+      "fullName": "惠州市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.11636,
+      "lng": 114.42356
+    },
+    {
+      "id": "city-205",
+      "name": "梅州",
+      "fullName": "梅州市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 24.29418,
+      "lng": 116.12954
+    },
+    {
+      "id": "city-206",
+      "name": "汕尾",
+      "fullName": "汕尾市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 22.79126,
+      "lng": 115.38155
+    },
+    {
+      "id": "city-207",
+      "name": "河源",
+      "fullName": "河源市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.74968,
+      "lng": 114.70745
+    },
+    {
+      "id": "city-208",
+      "name": "阳江",
+      "fullName": "阳江市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 21.86434,
+      "lng": 111.98849
+    },
+    {
+      "id": "city-209",
+      "name": "清远",
+      "fullName": "清远市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.68823,
+      "lng": 113.06247
+    },
+    {
+      "id": "city-210",
+      "name": "东莞",
+      "fullName": "东莞市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.02731,
+      "lng": 113.75842
+    },
+    {
+      "id": "city-211",
+      "name": "中山",
+      "fullName": "中山市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 22.52231,
+      "lng": 113.39942
+    },
+    {
+      "id": "city-212",
+      "name": "潮州",
+      "fullName": "潮州市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.66262,
+      "lng": 116.62947
+    },
+    {
+      "id": "city-213",
+      "name": "揭阳",
+      "fullName": "揭阳市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.55574,
+      "lng": 116.37851
+    },
+    {
+      "id": "city-214",
+      "name": "云浮",
+      "fullName": "云浮市",
+      "province": "广东省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 22.92091,
+      "lng": 112.05151
+    },
+    {
+      "id": "city-215",
+      "name": "南宁",
+      "fullName": "南宁市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 22.82261,
+      "lng": 108.37345
+    },
+    {
+      "id": "city-216",
+      "name": "柳州",
+      "fullName": "柳州市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 24.33196,
+      "lng": 109.43442
+    },
+    {
+      "id": "city-217",
+      "name": "桂林",
+      "fullName": "桂林市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 25.24289,
+      "lng": 110.20355
+    },
+    {
+      "id": "city-218",
+      "name": "梧州",
+      "fullName": "梧州市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.48275,
+      "lng": 111.28552
+    },
+    {
+      "id": "city-219",
+      "name": "北海",
+      "fullName": "北海市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 21.48684,
+      "lng": 109.12653
+    },
+    {
+      "id": "city-220",
+      "name": "防城港",
+      "fullName": "防城港市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 21.69301,
+      "lng": 108.36042
+    },
+    {
+      "id": "city-221",
+      "name": "钦州",
+      "fullName": "钦州市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 21.98659,
+      "lng": 108.66058
+    },
+    {
+      "id": "city-222",
+      "name": "贵港",
+      "fullName": "贵港市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.11745,
+      "lng": 109.60552
+    },
+    {
+      "id": "city-223",
+      "name": "玉林",
+      "fullName": "玉林市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 22.65983,
+      "lng": 110.18845
+    },
+    {
+      "id": "city-224",
+      "name": "百色",
+      "fullName": "百色市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.90819,
+      "lng": 106.62459
+    },
+    {
+      "id": "city-225",
+      "name": "贺州",
+      "fullName": "贺州市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 24.40945,
+      "lng": 111.57353
+    },
+    {
+      "id": "city-226",
+      "name": "河池",
+      "fullName": "河池市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 24.69891,
+      "lng": 108.0915
+    },
+    {
+      "id": "city-227",
+      "name": "来宾",
+      "fullName": "来宾市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.75655,
+      "lng": 109.22746
+    },
+    {
+      "id": "city-228",
+      "name": "崇左",
+      "fullName": "崇左市",
+      "province": "广西壮族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 22.38312,
+      "lng": 107.37152
+    },
+    {
+      "id": "city-229",
+      "name": "海口",
+      "fullName": "海口市",
+      "province": "海南省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 20.04405,
+      "lng": 110.32553
+    },
+    {
+      "id": "city-230",
+      "name": "三亚",
+      "fullName": "三亚市",
+      "province": "海南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 18.25874,
+      "lng": 109.51856
+    },
+    {
+      "id": "city-231",
+      "name": "三沙",
+      "fullName": "三沙市",
+      "province": "海南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.31657,
+      "lng": 112.26158
+    },
+    {
+      "id": "city-232",
+      "name": "儋州",
+      "fullName": "儋州市",
+      "province": "海南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 19.64279,
+      "lng": 109.17399
+    },
+    {
+      "id": "city-233",
+      "name": "重庆",
+      "fullName": "重庆市",
+      "province": "重庆市",
+      "level": "municipality",
+      "marketTier": "S",
+      "lat": 29.569,
+      "lng": 106.55843
+    },
+    {
+      "id": "city-234",
+      "name": "成都",
+      "fullName": "成都市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "S",
+      "lat": 30.65582,
+      "lng": 104.08153
+    },
+    {
+      "id": "city-235",
+      "name": "自贡",
+      "fullName": "自贡市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.34558,
+      "lng": 104.78445
+    },
+    {
+      "id": "city-236",
+      "name": "攀枝花",
+      "fullName": "攀枝花市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 26.58803,
+      "lng": 101.72554
+    },
+    {
+      "id": "city-237",
+      "name": "泸州",
+      "fullName": "泸州市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 28.87767,
+      "lng": 105.44852
+    },
+    {
+      "id": "city-238",
+      "name": "德阳",
+      "fullName": "德阳市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.13312,
+      "lng": 104.40442
+    },
+    {
+      "id": "city-239",
+      "name": "绵阳",
+      "fullName": "绵阳市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.47366,
+      "lng": 104.68556
+    },
+    {
+      "id": "city-240",
+      "name": "广元",
+      "fullName": "广元市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.44162,
+      "lng": 105.85042
+    },
+    {
+      "id": "city-241",
+      "name": "遂宁",
+      "fullName": "遂宁市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.5391,
+      "lng": 105.59942
+    },
+    {
+      "id": "city-242",
+      "name": "内江",
+      "fullName": "内江市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.58589,
+      "lng": 105.06459
+    },
+    {
+      "id": "city-243",
+      "name": "乐山",
+      "fullName": "乐山市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.55794,
+      "lng": 103.77254
+    },
+    {
+      "id": "city-244",
+      "name": "南充",
+      "fullName": "南充市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.84378,
+      "lng": 106.1175
+    },
+    {
+      "id": "city-245",
+      "name": "眉山",
+      "fullName": "眉山市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.08253,
+      "lng": 103.85656
+    },
+    {
+      "id": "city-246",
+      "name": "宜宾",
+      "fullName": "宜宾市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 28.75801,
+      "lng": 104.6494
+    },
+    {
+      "id": "city-247",
+      "name": "广安",
+      "fullName": "广安市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.46175,
+      "lng": 106.63955
+    },
+    {
+      "id": "city-248",
+      "name": "达州",
+      "fullName": "达州市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.21431,
+      "lng": 107.47459
+    },
+    {
+      "id": "city-249",
+      "name": "雅安",
+      "fullName": "雅安市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.01679,
+      "lng": 103.04954
+    },
+    {
+      "id": "city-250",
+      "name": "巴中",
+      "fullName": "巴中市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.87289,
+      "lng": 106.75159
+    },
+    {
+      "id": "city-251",
+      "name": "资阳",
+      "fullName": "资阳市",
+      "province": "四川省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 30.13496,
+      "lng": 104.63444
+    },
+    {
+      "id": "city-252",
+      "name": "阿坝藏族羌族",
+      "fullName": "阿坝藏族羌族自治州",
+      "province": "四川省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 32.90822,
+      "lng": 101.71361
+    },
+    {
+      "id": "city-253",
+      "name": "甘孜藏族",
+      "fullName": "甘孜藏族自治州",
+      "province": "四川省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 30.05528,
+      "lng": 101.96855
+    },
+    {
+      "id": "city-254",
+      "name": "凉山彝族",
+      "fullName": "凉山彝族自治州",
+      "province": "四川省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 27.88775,
+      "lng": 102.2735
+    },
+    {
+      "id": "city-255",
+      "name": "贵阳",
+      "fullName": "贵阳市",
+      "province": "贵州省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 26.65332,
+      "lng": 106.63658
+    },
+    {
+      "id": "city-256",
+      "name": "六盘水",
+      "fullName": "六盘水市",
+      "province": "贵州省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 26.59883,
+      "lng": 104.83755
+    },
+    {
+      "id": "city-257",
+      "name": "遵义",
+      "fullName": "遵义市",
+      "province": "贵州省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.7317,
+      "lng": 106.93343
+    },
+    {
+      "id": "city-258",
+      "name": "安顺",
+      "fullName": "安顺市",
+      "province": "贵州省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 26.25925,
+      "lng": 105.95442
+    },
+    {
+      "id": "city-259",
+      "name": "毕节",
+      "fullName": "毕节市",
+      "province": "贵州省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.29022,
+      "lng": 105.29859
+    },
+    {
+      "id": "city-260",
+      "name": "铜仁",
+      "fullName": "铜仁市",
+      "province": "贵州省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.73779,
+      "lng": 109.19644
+    },
+    {
+      "id": "city-261",
+      "name": "黔西南布依族苗族",
+      "fullName": "黔西南布依族苗族自治州",
+      "province": "贵州省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 27.01434,
+      "lng": 106.03857
+    },
+    {
+      "id": "city-262",
+      "name": "黔东南苗族侗族",
+      "fullName": "黔东南苗族侗族自治州",
+      "province": "贵州省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 26.5897,
+      "lng": 107.98945
+    },
+    {
+      "id": "city-263",
+      "name": "黔南布依族苗族",
+      "fullName": "黔南布依族苗族自治州",
+      "province": "贵州省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 26.26062,
+      "lng": 107.5284
+    },
+    {
+      "id": "city-264",
+      "name": "昆明",
+      "fullName": "昆明市",
+      "province": "云南省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 24.874,
+      "lng": 102.85245
+    },
+    {
+      "id": "city-265",
+      "name": "曲靖",
+      "fullName": "曲靖市",
+      "province": "云南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 25.49641,
+      "lng": 103.80243
+    },
+    {
+      "id": "city-266",
+      "name": "玉溪",
+      "fullName": "玉溪市",
+      "province": "云南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 24.35771,
+      "lng": 102.55356
+    },
+    {
+      "id": "city-267",
+      "name": "保山",
+      "fullName": "保山市",
+      "province": "云南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 25.13904,
+      "lng": 99.17727
+    },
+    {
+      "id": "city-268",
+      "name": "昭通",
+      "fullName": "昭通市",
+      "province": "云南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 27.34408,
+      "lng": 103.72351
+    },
+    {
+      "id": "city-269",
+      "name": "丽江",
+      "fullName": "丽江市",
+      "province": "云南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 26.86066,
+      "lng": 100.23246
+    },
+    {
+      "id": "city-270",
+      "name": "普洱",
+      "fullName": "普洱市",
+      "province": "云南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 22.83098,
+      "lng": 100.97257
+    },
+    {
+      "id": "city-271",
+      "name": "临沧",
+      "fullName": "临沧市",
+      "province": "云南省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 23.89047,
+      "lng": 100.09544
+    },
+    {
+      "id": "city-272",
+      "name": "楚雄彝族",
+      "fullName": "楚雄彝族自治州",
+      "province": "云南省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 25.05177,
+      "lng": 101.53441
+    },
+    {
+      "id": "city-273",
+      "name": "红河哈尼族彝族",
+      "fullName": "红河哈尼族彝族自治州",
+      "province": "云南省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 23.37449,
+      "lng": 102.42755
+    },
+    {
+      "id": "city-274",
+      "name": "文山壮族苗族",
+      "fullName": "文山壮族苗族自治州",
+      "province": "云南省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 23.40599,
+      "lng": 104.22257
+    },
+    {
+      "id": "city-275",
+      "name": "西双版纳傣族",
+      "fullName": "西双版纳傣族自治州",
+      "province": "云南省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 22.0136,
+      "lng": 100.80345
+    },
+    {
+      "id": "city-276",
+      "name": "大理白族",
+      "fullName": "大理白族自治州",
+      "province": "云南省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 25.5976,
+      "lng": 100.23652
+    },
+    {
+      "id": "city-277",
+      "name": "德宏傣族景颇族",
+      "fullName": "德宏傣族景颇族自治州",
+      "province": "云南省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 24.43801,
+      "lng": 98.59136
+    },
+    {
+      "id": "city-278",
+      "name": "怒江傈僳族",
+      "fullName": "怒江傈僳族自治州",
+      "province": "云南省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 25.82371,
+      "lng": 98.86329
+    },
+    {
+      "id": "city-279",
+      "name": "迪庆藏族",
+      "fullName": "迪庆藏族自治州",
+      "province": "云南省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 27.82518,
+      "lng": 99.70953
+    },
+    {
+      "id": "city-280",
+      "name": "拉萨",
+      "fullName": "拉萨市",
+      "province": "西藏自治区",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 29.65004,
+      "lng": 91.12082
+    },
+    {
+      "id": "city-281",
+      "name": "日喀则",
+      "fullName": "日喀则市",
+      "province": "西藏自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.27566,
+      "lng": 88.8937
+    },
+    {
+      "id": "city-282",
+      "name": "昌都",
+      "fullName": "昌都市",
+      "province": "西藏自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.14735,
+      "lng": 97.17958
+    },
+    {
+      "id": "city-283",
+      "name": "林芝",
+      "fullName": "林芝市",
+      "province": "西藏自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.65404,
+      "lng": 94.36806
+    },
+    {
+      "id": "city-284",
+      "name": "山南",
+      "fullName": "山南市",
+      "province": "西藏自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 29.24303,
+      "lng": 91.77868
+    },
+    {
+      "id": "city-285",
+      "name": "那曲",
+      "fullName": "那曲市",
+      "province": "西藏自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 31.48244,
+      "lng": 92.05734
+    },
+    {
+      "id": "city-286",
+      "name": "阿里",
+      "fullName": "阿里地区",
+      "province": "西藏自治区",
+      "level": "prefecture",
+      "marketTier": "B",
+      "lat": 32.50687,
+      "lng": 80.11278
+    },
+    {
+      "id": "city-287",
+      "name": "西安",
+      "fullName": "西安市",
+      "province": "陕西省",
+      "level": "prefecture_city",
+      "marketTier": "S",
+      "lat": 34.34727,
+      "lng": 108.94647
+    },
+    {
+      "id": "city-288",
+      "name": "铜川",
+      "fullName": "铜川市",
+      "province": "陕西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.90264,
+      "lng": 108.9524
+    },
+    {
+      "id": "city-289",
+      "name": "宝鸡",
+      "fullName": "宝鸡市",
+      "province": "陕西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.36892,
+      "lng": 107.24458
+    },
+    {
+      "id": "city-290",
+      "name": "咸阳",
+      "fullName": "咸阳市",
+      "province": "陕西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.33548,
+      "lng": 108.71542
+    },
+    {
+      "id": "city-291",
+      "name": "渭南",
+      "fullName": "渭南市",
+      "province": "陕西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.50572,
+      "lng": 109.51659
+    },
+    {
+      "id": "city-292",
+      "name": "延安",
+      "fullName": "延安市",
+      "province": "陕西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.59111,
+      "lng": 109.49658
+    },
+    {
+      "id": "city-293",
+      "name": "汉中",
+      "fullName": "汉中市",
+      "province": "陕西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.0738,
+      "lng": 107.02943
+    },
+    {
+      "id": "city-294",
+      "name": "榆林",
+      "fullName": "榆林市",
+      "province": "陕西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 38.29088,
+      "lng": 109.74162
+    },
+    {
+      "id": "city-295",
+      "name": "安康",
+      "fullName": "安康市",
+      "province": "陕西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 32.69051,
+      "lng": 109.0356
+    },
+    {
+      "id": "city-296",
+      "name": "商洛",
+      "fullName": "商洛市",
+      "province": "陕西省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.87863,
+      "lng": 109.92442
+    },
+    {
+      "id": "city-297",
+      "name": "兰州",
+      "fullName": "兰州市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 36.06723,
+      "lng": 103.84052
+    },
+    {
+      "id": "city-298",
+      "name": "嘉峪关",
+      "fullName": "嘉峪关市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 39.77796,
+      "lng": 98.2962
+    },
+    {
+      "id": "city-299",
+      "name": "金昌",
+      "fullName": "金昌市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 38.52582,
+      "lng": 102.19461
+    },
+    {
+      "id": "city-300",
+      "name": "白银",
+      "fullName": "白银市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.55083,
+      "lng": 104.14445
+    },
+    {
+      "id": "city-301",
+      "name": "天水",
+      "fullName": "天水市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 34.58741,
+      "lng": 105.73142
+    },
+    {
+      "id": "city-302",
+      "name": "武威",
+      "fullName": "武威市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.93438,
+      "lng": 102.64455
+    },
+    {
+      "id": "city-303",
+      "name": "张掖",
+      "fullName": "张掖市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 38.93207,
+      "lng": 100.45641
+    },
+    {
+      "id": "city-304",
+      "name": "平凉",
+      "fullName": "平凉市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.54923,
+      "lng": 106.67144
+    },
+    {
+      "id": "city-305",
+      "name": "酒泉",
+      "fullName": "酒泉市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 39.73847,
+      "lng": 98.50069
+    },
+    {
+      "id": "city-306",
+      "name": "庆阳",
+      "fullName": "庆阳市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.71522,
+      "lng": 107.64939
+    },
+    {
+      "id": "city-307",
+      "name": "定西",
+      "fullName": "定西市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 35.58683,
+      "lng": 104.63242
+    },
+    {
+      "id": "city-308",
+      "name": "陇南",
+      "fullName": "陇南市",
+      "province": "甘肃省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 33.40662,
+      "lng": 104.92857
+    },
+    {
+      "id": "city-309",
+      "name": "临夏回族",
+      "fullName": "临夏回族自治州",
+      "province": "甘肃省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 35.6099,
+      "lng": 103.24955
+    },
+    {
+      "id": "city-310",
+      "name": "甘南藏族",
+      "fullName": "甘南藏族自治州",
+      "province": "甘肃省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 34.98914,
+      "lng": 102.91758
+    },
+    {
+      "id": "city-311",
+      "name": "西宁",
+      "fullName": "西宁市",
+      "province": "青海省",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 36.62338,
+      "lng": 101.78445
+    },
+    {
+      "id": "city-312",
+      "name": "海东",
+      "fullName": "海东市",
+      "province": "青海省",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.50851,
+      "lng": 102.11044
+    },
+    {
+      "id": "city-313",
+      "name": "海北藏族",
+      "fullName": "海北藏族自治州",
+      "province": "青海省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 36.96066,
+      "lng": 100.90743
+    },
+    {
+      "id": "city-314",
+      "name": "黄南藏族",
+      "fullName": "黄南藏族自治州",
+      "province": "青海省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 35.5258,
+      "lng": 102.02243
+    },
+    {
+      "id": "city-315",
+      "name": "海南藏族",
+      "fullName": "海南藏族自治州",
+      "province": "青海省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 36.2921,
+      "lng": 100.62662
+    },
+    {
+      "id": "city-316",
+      "name": "果洛藏族",
+      "fullName": "果洛藏族自治州",
+      "province": "青海省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 34.47719,
+      "lng": 100.25159
+    },
+    {
+      "id": "city-317",
+      "name": "玉树藏族",
+      "fullName": "玉树藏族自治州",
+      "province": "青海省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 33.01098,
+      "lng": 97.01318
+    },
+    {
+      "id": "city-318",
+      "name": "海西蒙古族藏族",
+      "fullName": "海西蒙古族藏族自治州",
+      "province": "青海省",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 37.38275,
+      "lng": 97.3763
+    },
+    {
+      "id": "city-319",
+      "name": "银川",
+      "fullName": "银川市",
+      "province": "宁夏回族自治区",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 38.49246,
+      "lng": 106.23849
+    },
+    {
+      "id": "city-320",
+      "name": "石嘴山",
+      "fullName": "石嘴山市",
+      "province": "宁夏回族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 38.98968,
+      "lng": 106.3906
+    },
+    {
+      "id": "city-321",
+      "name": "吴忠",
+      "fullName": "吴忠市",
+      "province": "宁夏回族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 38.00371,
+      "lng": 106.20537
+    },
+    {
+      "id": "city-322",
+      "name": "固原",
+      "fullName": "固原市",
+      "province": "宁夏回族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 36.02162,
+      "lng": 106.24858
+    },
+    {
+      "id": "city-323",
+      "name": "中卫",
+      "fullName": "中卫市",
+      "province": "宁夏回族自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 37.5057,
+      "lng": 105.20357
+    },
+    {
+      "id": "city-324",
+      "name": "乌鲁木齐",
+      "fullName": "乌鲁木齐市",
+      "province": "新疆维吾尔自治区",
+      "level": "prefecture_city",
+      "marketTier": "A",
+      "lat": 43.83076,
+      "lng": 87.62444
+    },
+    {
+      "id": "city-325",
+      "name": "克拉玛依",
+      "fullName": "克拉玛依市",
+      "province": "新疆维吾尔自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 45.58568,
+      "lng": 84.8959
+    },
+    {
+      "id": "city-326",
+      "name": "吐鲁番",
+      "fullName": "吐鲁番市",
+      "province": "新疆维吾尔自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 42.95698,
+      "lng": 89.1973
+    },
+    {
+      "id": "city-327",
+      "name": "哈密",
+      "fullName": "哈密市",
+      "province": "新疆维吾尔自治区",
+      "level": "prefecture_city",
+      "marketTier": "B",
+      "lat": 42.82582,
+      "lng": 93.52122
+    },
+    {
+      "id": "city-328",
+      "name": "昌吉回族",
+      "fullName": "昌吉回族自治州",
+      "province": "新疆维吾尔自治区",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 44.01685,
+      "lng": 87.315
+    },
+    {
+      "id": "city-329",
+      "name": "博尔塔拉蒙古",
+      "fullName": "博尔塔拉蒙古自治州",
+      "province": "新疆维吾尔自治区",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 44.9122,
+      "lng": 82.07291
+    },
+    {
+      "id": "city-330",
+      "name": "巴音郭楞蒙古",
+      "fullName": "巴音郭楞蒙古自治州",
+      "province": "新疆维吾尔自治区",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 41.77029,
+      "lng": 86.15171
+    },
+    {
+      "id": "city-331",
+      "name": "阿克苏",
+      "fullName": "阿克苏地区",
+      "province": "新疆维吾尔自治区",
+      "level": "prefecture",
+      "marketTier": "B",
+      "lat": 41.17503,
+      "lng": 80.26694
+    },
+    {
+      "id": "city-332",
+      "name": "克孜勒苏柯尔克孜",
+      "fullName": "克孜勒苏柯尔克孜自治州",
+      "province": "新疆维吾尔自治区",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 39.72047,
+      "lng": 76.17431
+    },
+    {
+      "id": "city-333",
+      "name": "喀什",
+      "fullName": "喀什地区",
+      "province": "新疆维吾尔自治区",
+      "level": "prefecture",
+      "marketTier": "B",
+      "lat": 39.4761,
+      "lng": 75.99639
+    },
+    {
+      "id": "city-334",
+      "name": "和田",
+      "fullName": "和田地区",
+      "province": "新疆维吾尔自治区",
+      "level": "prefecture",
+      "marketTier": "B",
+      "lat": 37.12045,
+      "lng": 79.92851
+    },
+    {
+      "id": "city-335",
+      "name": "伊犁哈萨克",
+      "fullName": "伊犁哈萨克自治州",
+      "province": "新疆维吾尔自治区",
+      "level": "autonomous_prefecture",
+      "marketTier": "B",
+      "lat": 43.92272,
+      "lng": 81.33054
+    },
+    {
+      "id": "city-336",
+      "name": "塔城",
+      "fullName": "塔城地区",
+      "province": "新疆维吾尔自治区",
+      "level": "prefecture",
+      "marketTier": "B",
+      "lat": 46.75095,
+      "lng": 82.98724
+    },
+    {
+      "id": "city-337",
+      "name": "阿勒泰",
+      "fullName": "阿勒泰地区",
+      "province": "新疆维吾尔自治区",
+      "level": "prefecture",
+      "marketTier": "B",
+      "lat": 47.85073,
+      "lng": 88.14793
+    }
+  ]
+}

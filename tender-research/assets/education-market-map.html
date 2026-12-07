@@ -1,0 +1,138 @@
+<section class="finance-embed market-map-page" id="education-market-map" aria-labelledby="market-map-title" data-cities-url="./assets/data/market-cities.json?v=20261207a" data-institutions-url="./assets/data/market-institutions.json?v=20261207a">
+  <div class="finance-kicker">TENDER EDUCATION / CHINA CITY MARKET / EVIDENCE MAP</div>
+  <h2 class="finance-title" id="market-map-title">中国教育机构市场地图：把城市机会、公开机构与商机分开看</h2>
+  <p class="finance-dek">337 个城市市场观察单元全部上图。每个城市可以切换 1、2、3 家目标机构模型，实时计算首年合同额与续费 ARR；机构层先展示 146 条公开官网可核验记录和 1 条项目运营样本，共 147 条，未核验城市不会被编造机构名称。</p>
+  <div class="finance-meta"><span>相关产品</span><span>Tender Education</span><span>中国境内</span><span>城市数据 · 2026-12-07</span></div>
+
+  <div class="finance-body">
+    <section aria-labelledby="map-summary-title">
+      <div class="map-section-heading">
+        <div>
+          <span class="map-eyebrow">LIVE MODEL</span>
+          <h2 id="map-summary-title">先看全国盘面</h2>
+        </div>
+        <p>当前视图会随城市范围、省份、搜索和机构覆盖筛选同步重算。</p>
+      </div>
+      <div class="map-kpis" aria-live="polite">
+        <div class="map-kpi hot"><b id="map-visible-cities">337</b><span>当前城市观察单元</span></div>
+        <div class="map-kpi"><b id="map-target-institutions">674</b><span>目标机构数</span></div>
+        <div class="map-kpi"><b id="map-first-year">1.46 亿元</b><span>首年合同额</span></div>
+        <div class="map-kpi green"><b id="map-arr">1.05 亿元</b><span>续费 ARR</span></div>
+        <div class="map-kpi"><b id="map-verified-records">147</b><span>当前范围机构记录</span></div>
+      </div>
+      <div class="map-assumption-note">
+        <strong>计算口径</strong>
+        <span>单机构首年合同 21.59 万元</span>
+        <span>单机构续费 ARR 15.60 万元</span>
+        <span>默认每市 2 家目标机构</span>
+      </div>
+    </section>
+
+    <section class="map-controls-section" aria-labelledby="map-controls-title">
+      <div class="map-section-heading compact">
+        <div>
+          <span class="map-eyebrow">CONTROLS</span>
+          <h2 id="map-controls-title">筛选地图</h2>
+        </div>
+      </div>
+      <div class="map-controls">
+        <div class="map-control-group">
+          <label>城市范围</label>
+          <div class="map-segmented" id="map-scope-control" role="group" aria-label="城市范围">
+            <button type="button" data-scope="core">核心地级市 293</button>
+            <button type="button" data-scope="expanded">地级行政单元 333</button>
+            <button type="button" data-scope="all" class="active">全部城市市场 337</button>
+          </div>
+        </div>
+        <div class="map-control-group">
+          <label>每市目标机构</label>
+          <div class="map-segmented" id="map-target-control" role="group" aria-label="每市目标机构数">
+            <button type="button" data-target="1">1 家</button>
+            <button type="button" data-target="2" class="active">2 家</button>
+            <button type="button" data-target="3">3 家</button>
+          </div>
+        </div>
+        <div class="map-control-group map-search-group">
+          <label for="map-search">搜索城市或机构</label>
+          <input id="map-search" type="search" autocomplete="off" placeholder="例如：包头、广州、新东方、言文" />
+        </div>
+        <div class="map-control-group">
+          <label for="map-province">省份</label>
+          <select id="map-province"><option value="">全部省份</option></select>
+        </div>
+        <label class="map-check">
+          <input id="map-only-covered" type="checkbox" />
+          <span>只看已有机构记录的城市</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="map-stage-section" aria-labelledby="map-stage-title">
+      <div class="map-section-heading compact">
+        <div>
+          <span class="map-eyebrow">GEOGRAPHY</span>
+          <h2 id="map-stage-title">城市与机构地图</h2>
+        </div>
+        <p>点击城市查看目标机构模型、首年合同、续费 ARR 和公开核验记录。</p>
+      </div>
+      <div class="map-stage">
+        <div id="market-leaflet" class="market-leaflet" aria-label="中国教育机构市场地图"></div>
+        <aside class="map-detail" id="map-detail" aria-live="polite">
+          <div class="map-detail-empty">
+            <span>SELECT A CITY</span>
+            <h3>点击地图上的城市点位</h3>
+            <p>城市面板会展开该市场的目标机构模型、收入空间和公开核验机构。未收录机构名称的城市会显示核验入口，不会用推测名称填充。</p>
+          </div>
+        </aside>
+      </div>
+      <div class="map-legend">
+        <span><i class="legend-dot tier-s"></i>S 级全国枢纽</span>
+        <span><i class="legend-dot tier-a"></i>A 级省会/计划单列</span>
+        <span><i class="legend-dot tier-b"></i>B 级其他地级市场</span>
+        <span><i class="legend-ring"></i>有公开机构记录</span>
+      </div>
+    </section>
+
+    <section aria-labelledby="map-table-title">
+      <div class="map-section-heading compact">
+        <div>
+          <span class="map-eyebrow">CITY LEDGER</span>
+          <h2 id="map-table-title">城市市场清单</h2>
+        </div>
+        <p id="map-table-count">当前显示 337 个城市。</p>
+      </div>
+      <div class="table-shell map-table-shell">
+        <table class="map-table">
+          <thead>
+            <tr><th>城市</th><th>省份</th><th>类型</th><th>目标机构</th><th>首年合同</th><th>续费 ARR</th><th>公开记录</th><th>查看</th></tr>
+          </thead>
+          <tbody id="map-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="map-read-title">
+      <h2 id="map-read-title">这张地图怎么读</h2>
+      <div class="map-read-grid">
+        <article><span>01</span><h3>城市机会层</h3><p>337 个点位是市场观察单元。293 个核心地级市、333 个地级行政单元、4 个直辖市分开筛选。点位来自城市中心近似坐标，用于销售规划和市场测算。</p></article>
+        <article><span>02</span><h3>公开核验机构层</h3><p>名称来自可访问的机构官网城市页或品牌官网。每条记录保留来源链接、读取日期和证据级别。没有来源就不写机构名称。</p></article>
+        <article><span>03</span><h3>商机层</h3><p>试点、访谈、报价、合同、回款和联系人属于内部经营数据，不放进公开地图。公开页面只展示城市机会和可核验机构。</p></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="map-source-title">
+      <h2 id="map-source-title">数据来源与名单边界</h2>
+      <div class="map-source-grid">
+        <div class="note-card"><h3>城市点位</h3><p><a href="https://github.com/qfz9527/city-geo" target="_blank" rel="noopener">qfz9527/city-geo</a>，木兰宽松许可证第 2 版，上游为 Administrative-divisions-of-China 与百度地图。城市中心坐标仅用于地图展示。</p></div>
+        <div class="note-card"><h3>机构样本</h3><p>新东方城市官网页 140 条，学而思、昂立、思考乐、学大、豆神、高途品牌官网 6 条，言文项目运营样本 1 条。全部标记来源和证据级别。</p></div>
+        <div class="note-card"><h3>核验入口</h3><p>区域头部机构仍应通过<a href="https://xwpx.eduyun.cn/" target="_blank" rel="noopener">全国校外教育培训监管与服务综合平台</a>、地方教育局名单、机构官网和企业信用信息公示系统逐城核验。</p></div>
+      </div>
+      <div class="callout"><strong>名单边界</strong><p>公开地图给出城市全量机会和首批可核验机构，不把“未收录”解释成“当地没有机构”。全国地级市区域头部机构完整实名库需要逐城监管名单与企业登记数据持续补全。</p></div>
+    </section>
+
+    <section aria-labelledby="map-links-title">
+      <h2 id="map-links-title">继续阅读</h2>
+      <div class="note-card"><h3>相关入口</h3><ul><li><a href="#education-market-size">中国地级市教育机构市场规模</a></li><li><a href="#education-financials">Tender Education 中国境内 4,000 万元预算</a></li><li><a href="#related-products">返回相关产品</a></li></ul></div>
+    </section>
+  </div>
+</section>

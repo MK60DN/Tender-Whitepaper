@@ -21,6 +21,9 @@
     <link rel="stylesheet" crossorigin href="./assets/index-DBkt4nWN.css">
     <link rel="stylesheet" href="./assets/finance-article.css">
     <link rel="stylesheet" href="./assets/related-products.css">
+    <link rel="stylesheet" href="./assets/vendor/leaflet/leaflet.css">
+    <link rel="stylesheet" href="./assets/market-map.css?v=20261207a">
+    <script src="./assets/vendor/leaflet/leaflet.js"></script>
 </head>
   <body>
     <div id="root"></div>
@@ -33,9 +36,11 @@
         '#related-products': { file: './assets/related-products.html', nav: 'products' },
         '#education-financials': { file: './assets/education-financials-v2.html?v=20261207c', nav: 'products' },
         '#education-market-size': { file: './assets/education-market-size.html?v=20261207a', nav: 'products' },
+        '#education-market-map': { file: './assets/education-market-map.html?v=20261207a', nav: 'products' },
         '#tender-life': { file: './assets/tender-life.html', nav: 'products' }
       };
       const cache = new Map();
+      let marketScriptPromise = null;
       let currentView = null;
       let currentKey = null;
       let routing = false;
@@ -52,6 +57,18 @@
         cache.set(file, html);
         return html;
       };
+      const loadMarketScript = () => {
+        if (window.TenderMarketMap) return Promise.resolve();
+        if (marketScriptPromise) return marketScriptPromise;
+        marketScriptPromise = new Promise((resolve, reject) => {
+          const script = document.createElement('script');
+          script.src = './assets/education-market-map.js?v=20261207a';
+          script.onload = resolve;
+          script.onerror = () => reject(new Error('market map script failed'));
+          document.head.appendChild(script);
+        });
+        return marketScriptPromise;
+      };
       const setNavState = (active) => {
         const finance = document.querySelector('[data-finance-nav]');
         const products = document.querySelector('[data-products-nav]');
@@ -61,7 +78,11 @@
         if (roadmap) roadmap.className = active ? inactiveClass : (roadmapClass || roadmap.className);
       };
       const clearRouteView = () => {
-        if (currentView) { currentView.remove(); currentView = null; }
+        if (currentView) {
+          if (currentKey === '#education-market-map' && window.TenderMarketMap) window.TenderMarketMap.destroy();
+          currentView.remove();
+          currentView = null;
+        }
         currentKey = null;
         const article = findArticle();
         if (article) article.style.display = '';
@@ -73,12 +94,19 @@
         if (!route || !article) return false;
         const html = await loadFragment(route.file);
         if (currentKey !== key || !currentView) {
-          if (currentView) currentView.remove();
+          if (currentView) {
+            if (currentKey === '#education-market-map' && window.TenderMarketMap) window.TenderMarketMap.destroy();
+            currentView.remove();
+          }
           const holder = document.createElement('div');
           holder.innerHTML = html;
           currentView = holder.firstElementChild;
           article.parentNode.insertBefore(currentView, article);
           currentKey = key;
+          if (key === '#education-market-map') {
+            await loadMarketScript();
+            await window.TenderMarketMap.init(currentView);
+          }
         }
         article.style.display = 'none';
         setNavState(route.nav);
