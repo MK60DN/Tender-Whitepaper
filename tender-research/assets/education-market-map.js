@@ -155,7 +155,8 @@
         <div><span>首年合同额</span><b>${formatWan(firstYear)}</b></div>
         <div><span>续费 ARR</span><b>${formatWan(arr)}</b></div>
       </div>
-      <h4>公开核验记录 · ${formatNumber(institutions.length)} 条</h4>
+      <h4>公开机构记录 · ${formatNumber(institutions.length)} 条</h4>
+      <p class="detail-anchor-note">公开记录是市场锚点，不等同于竞对关系。</p>
       <div class="detail-institutions">${records}</div>
       <div class="detail-actions"><button type="button" id="map-detail-reset">回到全国视图</button><a href="#education-market-size">查看市场测算方法</a></div>
     </div>`;

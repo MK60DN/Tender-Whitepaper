@@ -36,7 +36,7 @@
         '#related-products': { file: './assets/related-products.html', nav: 'products' },
         '#education-financials': { file: './assets/education-financials-v2.html?v=20261207c', nav: 'products' },
         '#education-market-size': { file: './assets/education-market-size.html?v=20261207a', nav: 'products' },
-        '#education-market-map': { file: './assets/education-market-map.html?v=20261207a', nav: 'products' },
+        '#education-market-map': { file: './assets/education-market-map.html?v=20261207b', nav: 'products' },
         '#tender-life': { file: './assets/tender-life.html', nav: 'products' }
       };
       const cache = new Map();
@@ -62,7 +62,7 @@
         if (marketScriptPromise) return marketScriptPromise;
         marketScriptPromise = new Promise((resolve, reject) => {
           const script = document.createElement('script');
-          script.src = './assets/education-market-map.js?v=20261207a';
+          script.src = './assets/education-market-map.js?v=20261207b';
           script.onload = resolve;
           script.onerror = () => reject(new Error('market map script failed'));
           document.head.appendChild(script);
