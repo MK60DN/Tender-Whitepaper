@@ -2,7 +2,7 @@
 
 > **最新更新 / Latest update · 2026-12-07**
 >
-> Tender Life 已按 Tender Education 的页面组织拆开：[产品定位](#tender-life)、[高校毕业生 C 端市场](#tender-life-market-size)、[财务模型](#tender-life-financials)、[职业世界地图](#tender-life-career-map)、[竞对分析](#tender-life-competitive-landscape) 各自独立成页。旧的合并入口保留为市场页兼容链接，不再在“相关产品”里把市场、财务、地图和竞对挤在同一篇。
+> Tender Life 已按 Tender Education 的页面组织拆开：[产品定位](#tender-life)、[高校毕业生 C 端市场](#tender-life-market-size)、[财务模型](#tender-life-financials)、[职业世界地图](#tender-life-career-map)、[竞对分析](#tender-life-competitive-landscape) 各自独立成页。旧的合并入口保留为市场页兼容链接，不再在“相关产品”里把市场、财务、地图和竞对挤在同一篇；产品定位页已删除关于页面拆分方式的说明文字。
 >
 > **上一版更新 · 2026-12-07**
 >
