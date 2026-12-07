@@ -2,7 +2,7 @@
 
 > **最新更新 / Latest update · 2026-12-07**
 >
-> 新增公开财务研究 [《三家公司，一本集团账：Tender PBC 如何把 2 亿元真正花对》](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#finance-accounting)：内容并入研究志阅读顺序，位于 36 个月实施路线之后，分别呈现 Tender Labs、Tender Education、Tender Life 的独立损益、内部服务、现金表和集团合并抵消。
+> 新增公开财务研究 [《三家公司，一本集团账：Tender PBC 如何把 2 亿元真正花对》](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#finance-accounting)：内容并入研究志阅读顺序，位于 36 个月实施路线正文之后，不单独成页或新增导航入口；分别呈现 Tender Labs、Tender Education、Tender Life 的独立损益、内部服务、现金表和集团合并抵消。
 >
 > **上一版更新 · 2026-12-05**
 >
@@ -22,7 +22,7 @@ Public reading, download and feedback site for the Tender × DAOQL living whitep
 
 - Web: https://mk60dn.github.io/Tender-Whitepaper/whitepaper.html
 - Research: https://mk60dn.github.io/Tender-Whitepaper/tender-research/
-- Finance article: https://mk60dn.github.io/Tender-Whitepaper/tender-research/#finance-accounting
+- Finance section: https://mk60dn.github.io/Tender-Whitepaper/tender-research/#finance-accounting
 - Version: v1.1 · 2026-11-06 · digital sovereignty + new digital economics
 - Markdown: content/Tender-DAOQL-Data-Water-Whitepaper-v1.1.md
 - PDF: assets/docs/Tender-DAOQL-Data-Water-Whitepaper-v1.1.pdf
