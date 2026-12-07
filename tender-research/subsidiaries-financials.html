@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <title>Tender PBC 三子公司独立财务核算 — Tender Research</title>
+  <meta name="description" content="Tender PBC 如何把 2 亿元 36 个月预算拆入 Tender Labs、Tender Education 与 Tender Life，并通过内部服务、独立损益、现金表和合并抵消形成可经营、可审计的财务结构。">
+  <meta property="og:title" content="Tender PBC 三子公司独立财务核算">
+  <meta property="og:description" content="2 亿元不是一个大口袋：Labs 做研究，Education 做机构，Life 做个人，三家独立核算后在母公司合并。">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f8f4f3;--paper-deep:#f1ebe8;--ink:#1c1917;--muted:#6b625d;--line:#ddd5d0;--accent:#ea4314;--accent-soft:#fff0ea;--green:#1f6f55;--green-soft:#e8f3ee;--shadow:0 18px 60px rgba(46,31,24,.08);--serif:"Noto Serif SC","Source Serif 4",serif;--sans:"Noto Sans SC","Public Sans",sans-serif;--mono:"JetBrains Mono",monospace}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 12% 0%,rgba(234,67,20,.07),transparent 26rem),radial-gradient(circle at 92% 20%,rgba(38,93,143,.06),transparent 30rem),var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75}a{color:inherit}
+    .site-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(24px,calc((100vw - 1120px)/2));border-bottom:1px solid rgba(221,213,208,.82);background:rgba(248,244,243,.92);backdrop-filter:blur(16px)}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--ink);color:var(--paper);font-weight:800;font-size:18px}.brand strong{display:block;font-family:var(--serif);font-size:18px;line-height:1.1}.brand small{display:block;margin-top:3px;color:var(--muted);font-size:11px}
+    .nav{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;font-weight:600}.nav a{color:var(--muted);text-decoration:none}.nav a:hover,.nav a[aria-current="page"]{color:var(--accent)}
+    .hero{max-width:1120px;margin:0 auto;padding:72px 24px 34px}.eyebrow{color:var(--accent);font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.13em}h1,h2,h3{font-family:var(--serif);letter-spacing:-.02em}h1{max-width:980px;margin:18px 0 22px;font-size:clamp(38px,6vw,68px);line-height:1.13;font-weight:700}.dek{max-width:800px;margin:0;color:#514944;font-size:clamp(17px,2vw,21px);line-height:1.8}.meta{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:26px;color:var(--muted);font-size:12px}.meta span{display:inline-flex;align-items:center;gap:7px}.dot{width:5px;height:5px;border-radius:99px;background:var(--accent)}
+    .article{max-width:980px;margin:0 auto;padding:20px 24px 90px}.article>section{margin-top:62px}h2{margin:0 0 18px;font-size:clamp(28px,4vw,40px);line-height:1.3}h3{margin:32px 0 10px;font-size:23px;line-height:1.4}p{margin:0 0 16px}.lead{font-size:19px;line-height:1.95}
+    .stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:32px 0}.stat{padding:20px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.58);box-shadow:var(--shadow)}.stat b{display:block;font-family:var(--serif);font-size:30px;line-height:1.2}.stat span{display:block;margin-top:5px;color:var(--muted);font-size:12px}.stat.hot b{color:var(--accent)}.stat.green b{color:var(--green)}
+    .callout{margin:28px 0;padding:22px 24px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 14px 14px 0;background:var(--accent-soft)}.callout strong{font-family:var(--serif);font-size:19px}
+    .entity-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}.entity{padding:22px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.68);box-shadow:var(--shadow)}.entity .tag{display:inline-block;padding:4px 9px;border-radius:99px;background:var(--paper-deep);color:var(--muted);font-family:var(--mono);font-size:10px}.entity h3{margin:14px 0 8px;font-size:22px}.entity p{color:var(--muted);font-size:14px}.entity .number{margin-top:16px;font-family:var(--serif);font-size:27px;font-weight:700}.entity .number small{display:block;color:var(--muted);font-family:var(--sans);font-size:11px;font-weight:500}
+  </style>
+</head>
+<body>
+<style>
+.table-shell{margin:22px 0 30px;overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.66)}table{width:100%;min-width:680px;border-collapse:collapse;font-size:14px}th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}th:first-child,td:first-child{text-align:left}th{background:var(--paper-deep);color:var(--muted);font-size:11px;letter-spacing:.04em}tr:last-child td{border-bottom:0}tfoot td{font-weight:700;background:#fbf8f6}.neg{color:var(--accent);font-weight:700}.pos{color:var(--green);font-weight:700}
+.matrix{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:start;margin:24px 0}.note-card{padding:22px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.62)}.note-card h3{margin-top:0}.note-card ul{margin:0;padding-left:20px}.note-card li{margin:10px 0}.badge-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 24px}.badge{padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted);font-size:11px}
+.quote{margin:34px 0;padding:26px 30px;border-radius:18px;background:var(--ink);color:#fff8f4;font-family:var(--serif);font-size:22px;line-height:1.65}.footer{max-width:1120px;margin:0 auto;padding:34px 24px 70px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.footer-links{display:flex;flex-wrap:wrap;gap:12px 22px;margin-bottom:18px}.footer a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}.contact{display:flex;align-items:center;gap:16px;margin-top:22px;padding:16px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.55)}.contact img{width:112px;height:112px;object-fit:cover;border-radius:12px}.contact strong{display:block;color:var(--ink);font-family:var(--serif);font-size:18px}.print-hint{margin-top:18px;font-size:12px;color:var(--muted)}
+@media(max-width:840px){.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.entity-grid,.matrix{grid-template-columns:1fr}.nav{gap:12px}}@media(max-width:560px){.site-header{align-items:flex-start}.brand small{display:none}.nav{justify-content:flex-end;font-size:12px}.hero{padding-top:48px}.stat-grid{grid-template-columns:1fr}.contact{align-items:flex-start}}@media print{body{background:white}.site-header,.footer,.print-hint{display:none}.hero,.article{max-width:none;padding-left:0;padding-right:0}.stat,.entity,.table-shell,.note-card{box-shadow:none;break-inside:avoid}a{text-decoration:none}}
+</style>
+<header class="site-header">
+  <a class="brand" href="./" aria-label="Tender Research 首页"><span class="brand-mark">T</span><span><strong>Tender Research</strong><small>温柔地了解您的心智</small></span></a>
+  <nav class="nav" aria-label="主导航"><a href="./">研究志首页</a><a href="./#roadmap">36 个月路线</a><a href="../whitepaper.html">总白皮书 V6.0</a><a href="subsidiaries-financials.html" aria-current="page">财务研究</a></nav>
+</header>
+<main>
+<header class="hero">
+  <div class="eyebrow">TENDER PBC / FINANCIAL RESEARCH / 2026-12-07</div>
+  <h1>三家公司，一本集团账：Tender PBC 如何把 2 亿元真正花对</h1>
+  <p class="dek">Tender Labs 做研究，Tender Education 做机构，Tender Life 做个人。它们不是三个并列的功能模块，而是三种不同的收入、成本、现金和责任结构。本文第一次把三家的独立损益、内部服务和集团合并放到同一张桌面上。</p>
+  <div class="meta"><span><i class="dot"></i>Tender Research</span><span>管理核算 · 2 亿元 / 36 个月</span><span>约 14 分钟</span><span>2026 年 12 月 7 日</span></div>
+</header>
+<article class="article">
+<section aria-labelledby="conclusion">
+  <h2 id="conclusion">先看结论：2 亿元不是一个大口袋</h2>
+  <p class="lead">集团总预算回答“整个 PBC 三年花多少钱”；独立财务核算回答“每一家自己挣多少、花多少、缺多少、什么时候接近平衡”。如果这两本账混在一起，研究会被短期收入挤压，机构交付和个人增长也会互相补贴。</p>
+  <div class="stat-grid"><div class="stat hot"><b>20,000</b><span>万元 · 36 个月集团直接成本</span></div><div class="stat"><b>9,820</b><span>万元 · 三子公司三年外部收入</span></div><div class="stat"><b>7,300</b><span>万元 · 内部服务收入 / 采购</span></div><div class="stat green"><b>3,320</b><span>万元 · 第 3 年末集团现金</span></div></div>
+  <div class="callout"><strong>核心判断：</strong>Education 和 Life 在第 3 年出现正经营结余；Labs 第 3 年仍差 200 万元；PBC 是长期平台、治理和公共福利成本中心。集团前期需要资金投入，但每一笔投入都能回到具体主体、具体工作包和具体里程碑。</div>
+</section>
+<section aria-labelledby="structure">
+  <h2 id="structure">三家公司分别做什么</h2>
+  <div class="entity-grid"><article class="entity"><span class="tag">RESEARCH</span><h3>Tender Labs</h3><p>建模、DAOQL、知识森林、科学实验、评测与复现。它不直接卖课，也不直接承接机构合同。</p><div class="number">3,900 万<small>三年直接成本</small></div></article><article class="entity"><span class="tag">INSTITUTIONS</span><h3>Tender Education</h3><p>机构版、班主任增强、心理咨询师协作、学科老师支持、实施与续费。它对机构合同和交付负责。</p><div class="number">4,700 万<small>三年直接成本</small></div></article><article class="entity"><span class="tag">INDIVIDUALS</span><h3>Tender Life</h3><p>个人版、语言 + 手环、个人知识森林、增长与订阅。它对个人体验、设备和续费负责。</p><div class="number">5,300 万<small>三年直接成本</small></div></article></div>
+  <p>母集团 Tender PBC 持有品牌、核心 IP、公共福利章程、共享平台、安全、法务和审计；三家子公司使用这些能力时，要形成内部服务采购。Labs 和 PBC 也可以分别是其他主体的服务提供方。内部服务不是免费资源，而是有合同、有验收、有价格的关联交易。</p>
+</section>
+<section aria-labelledby="labs">
+  <h2 id="labs">Tender Labs：研究不是免费资源</h2>
+  <p>Labs 三年直接成本 3,900 万元，外部研究合作与评测收入 473 万元，向 PBC、Education、Life 提供模型与研究服务形成内部收入 2,700 万元，同时向 PBC 采购共享服务 600 万元。三年经营结余为 -1,327 万元。</p>
+  <div class="table-shell"><table><thead><tr><th>项目（万元）</th><th>第 1 年</th><th>第 2 年</th><th>第 3 年</th><th>合计</th></tr></thead><tbody><tr><td>外部收入</td><td>13</td><td>110</td><td>350</td><td>473</td></tr><tr><td>内部服务收入</td><td>600</td><td>1,000</td><td>1,100</td><td>2,700</td></tr><tr><td>总收入</td><td>613</td><td>1,110</td><td>1,450</td><td>3,173</td></tr><tr><td>直接运营成本</td><td>1,050</td><td>1,450</td><td>1,400</td><td>3,900</td></tr><tr><td>向 PBC 采购</td><td>100</td><td>250</td><td>250</td><td>600</td></tr><tr><td>经营结余</td><td class="neg">-537</td><td class="neg">-590</td><td class="neg">-200</td><td class="neg">-1,327</td></tr></tbody></table></div>
+  <p>Labs 的价值不应只用短期利润评价。模型卡、数据卡、实验登记、负结果、复现包和长期 IP 都是资产。但它也不能用“研究很重要”绕开预算和验收；每一个研究包都要有负责人、假设、数据版本、停止条件和交付物。</p>
+</section>
+<section aria-labelledby="education">
+  <h2 id="education">Tender Education：机构业务必须自己站住</h2>
+  <p>Education 三年外部收入 5,120 万元，直接成本 4,700 万元，向 PBC 采购共享服务 1,800 万元，向 Labs 采购模型与评测 1,200 万元。三年经营结余为 -2,580 万元，但第 3 年转正为 1,200 万元。</p>
+  <div class="table-shell"><table><thead><tr><th>项目（万元）</th><th>第 1 年</th><th>第 2 年</th><th>第 3 年</th><th>合计</th></tr></thead><tbody><tr><td>外部收入</td><td>120</td><td>1,000</td><td>4,000</td><td>5,120</td></tr><tr><td>直接运营成本</td><td>1,300</td><td>1,750</td><td>1,650</td><td>4,700</td></tr><tr><td>向 PBC 采购</td><td>500</td><td>650</td><td>650</td><td>1,800</td></tr><tr><td>向 Labs 采购</td><td>250</td><td>450</td><td>500</td><td>1,200</td></tr><tr><td>经营结余</td><td class="neg">-1,930</td><td class="neg">-1,850</td><td class="pos">1,200</td><td class="neg">-2,580</td></tr></tbody></table></div>
+  <p>机构版的商业逻辑很直接：平台费、席位费、设备包、实施和数据合规服务。但它也有最慢的现金节奏：机构销售 3—6 个月，回款 60—90 天，实施和班主任培训需要真人投入。第 3 年转正不是自然发生，而是合同、实施、续费和回款同时成立的结果。</p>
+</section>
+<section aria-labelledby="life">
+  <h2 id="life">Tender Life：个人增长不能靠机构补贴</h2>
+  <p>Life 三年外部收入 4,227 万元，直接成本 5,300 万元，向 PBC 采购共享服务 2,200 万元，向 Labs 采购模型与评测 1,100 万元。三年经营结余为 -4,373 万元，第 3 年转正为 300 万元。</p>
+  <div class="table-shell"><table><thead><tr><th>项目（万元）</th><th>第 1 年</th><th>第 2 年</th><th>第 3 年</th><th>合计</th></tr></thead><tbody><tr><td>外部收入</td><td>87</td><td>990</td><td>3,150</td><td>4,227</td></tr><tr><td>直接运营成本</td><td>1,800</td><td>1,900</td><td>1,600</td><td>5,300</td></tr><tr><td>向 PBC 采购</td><td>600</td><td>800</td><td>800</td><td>2,200</td></tr><tr><td>向 Labs 采购</td><td>250</td><td>400</td><td>450</td><td>1,100</td></tr><tr><td>经营结余</td><td class="neg">-2,563</td><td class="neg">-2,110</td><td class="pos">300</td><td class="neg">-4,373</td></tr></tbody></table></div>
+  <p>个人业务的核心不是“把内容做得更热闹”，而是订阅、设备、续费、退款、CAC 和现金回收。设备库存不超过 90 天预测用量；个人年费按服务期确认；用户退出要有清晰的退款和删除流程。个人数据不自动进入机构报告。</p>
+</section>
+<section aria-labelledby="internal">
+  <h2 id="internal">内部服务不是左手倒右手</h2>
+  <p>母子公司之间提供平台、模型、品牌、安全、财务和研究服务，要有服务清单、合同、价格、验收、发票和付款。否则集团的收入和成本会重复计算，税务和审计也无法解释。</p>
+  <div class="matrix"><div class="note-card"><h3>PBC → 三家子公司</h3><ul><li><strong>4,600 万元</strong>：共享平台、品牌、安全、财务与治理。</li><li>Education 占 1,800 万元，Life 占 2,200 万元，Labs 占 600 万元。</li><li>定价按席位、调用量、工时或固定项目费分摊。</li></ul></div><div class="note-card"><h3>Labs → PBC / Education / Life</h3><ul><li><strong>2,700 万元</strong>：模型、DAOQL、知识森林、实验与评测。</li><li>PBC 占 400 万元，Education 占 1,200 万元，Life 占 1,100 万元。</li><li>无验收不确认内部收入。</li></ul></div></div>
+  <div class="callout"><strong>合并规则：</strong>内部服务收入与内部采购相加为 7,300 万元，集团合并时必须完全抵消。否则集团会虚增收入和成本，看起来更“大”，实际更不透明。</div>
+</section>
+<section aria-labelledby="consolidation">
+  <h2 id="consolidation">合并之后：集团到底怎么样</h2>
+  <div class="table-shell"><table><thead><tr><th>项目（万元）</th><th>第 1 年</th><th>第 2 年</th><th>第 3 年</th><th>合计</th></tr></thead><tbody><tr><td>外部收入</td><td>220</td><td>2,100</td><td>7,500</td><td>9,820</td></tr><tr><td>直接运营成本</td><td>5,850</td><td>7,300</td><td>6,850</td><td>20,000</td></tr><tr><td>内部收入 / 采购抵消</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>集团经营结余</td><td class="neg">-5,630</td><td class="neg">-5,200</td><td class="pos">650</td><td class="neg">-10,180</td></tr><tr><td>母公司资金投入</td><td>4,700</td><td>4,900</td><td>1,500</td><td>11,100</td></tr><tr><td>期末现金</td><td>1,470</td><td>1,170</td><td>3,320</td><td>3,320</td></tr></tbody></table></div>
+  <p>这张表最重要的不是 -10,180 这个数字，而是它如何被解释：20,000 万元直接成本减去 9,820 万元外部收入，内部交易全部抵消。前两年是底座、研究、设备和试点投入；第 3 年集团经营结余转正，但仍需要足够的现金安全垫支持机构回款、个人退款和设备库存。</p>
+  <div class="quote">三家公司不是三个平行项目，而是同一条公共心智基础设施的三个工作面：Labs 把未知变成可验证，Education 把能力交给机构，Life 把支持带回个人。</div>
+</section>
+<section aria-labelledby="governance">
+  <h2 id="governance">为什么这套账必须现在做</h2>
+  <div class="badge-row"><span class="badge">独立核算</span><span class="badge">关联交易</span><span class="badge">现金安全垫</span><span class="badge">证据边界</span><span class="badge">公共福利治理</span></div>
+  <p>因为 Tender 不是单一产品公司。研究需要长期投入，机构业务要承担未成年人、学校数据和真人教师责任，个人业务要处理健康设备、订阅、退款和个人授权，母集团还要守住公共福利使命。只要其中一条账不清，后面就会出现两种风险：研究被短期变现挤压，或者业务用增长掩盖亏损。</p>
+  <p>所以本稿把独立损益、现金表、内部交易和合并抵消同时建立。它是管理核算基线，下一步要用真实合同、发票、银行流水、会计科目、税务意见和外部审计把它变成正式财务系统。</p>
+</section>
+<section aria-labelledby="read-more">
+  <h2 id="read-more">继续阅读</h2>
+  <div class="note-card"><h3>同一组研究的不同入口</h3><ul><li><a href="./">返回 Tender Research 研究志</a>：白皮书导读、七幕结构、证据边界与实施路线。</li><li><a href="./#roadmap">36 个月实施路线</a>：按依赖、证据、资金与治理节点推进。</li><li><a href="../whitepaper.html">Tender 总白皮书 V6.0</a>：生命、心智与共同世界的完整叙述。</li><li><a href="../mentalization-data-whitepaper.html">心智化数据白皮书 V1.0</a>：心智化数据、MLR 与 6G 数据平面。</li></ul></div>
+</section>
+</article>
+</main>
+<footer class="footer">
+  <div class="footer-links"><a href="./">Tender Research</a><a href="../index.html">白皮书文库</a><a href="../whitepaper.html">总白皮书 V6.0</a><a href="../mentalization-data-whitepaper.html">心智化数据 V1.0</a><a href="https://github.com/MK60DN/Tender-Whitepaper/issues/new?template=whitepaper_feedback.yml">提供反馈</a></div>
+  <p>管理核算口径：本文用规划预算和内部服务假设解释主体财务结构，不把规划写成已到账资金，不把管理报表写成审计报告，也不把外部收入模型写成已成交收入。</p>
+  <div class="contact"><img src="./assets/wechat-contact-full-Bn-UJ3de.jpg" alt="Tender 联系二维码"><div><strong>和 Tender 团队聊聊</strong><span>研究合作、机构试点、数据与方法评审，欢迎带着具体问题来。</span></div></div>
+  <p class="print-hint">打印提示：页面已适配打印，表格和主体卡片会自动避开分页断裂。</p>
+</footer>
+</body>
+</html>
