@@ -24,7 +24,7 @@ Public reading, download and feedback site for the Tender × DAOQL living whitep
 - Research: https://mk60dn.github.io/Tender-Whitepaper/tender-research/
 - Finance page: https://mk60dn.github.io/Tender-Whitepaper/tender-research/#finance-accounting
 - Related products: https://mk60dn.github.io/Tender-Whitepaper/tender-research/#related-products
-- Tender Education article: https://mk60dn.github.io/Tender-Whitepaper/tender-research/#education-financials
+- Tender Education recalculation article: https://mk60dn.github.io/Tender-Whitepaper/tender-research/#education-financials
 - Version: v1.1 · 2026-11-06 · digital sovereignty + new digital economics
 - Markdown: content/Tender-DAOQL-Data-Water-Whitepaper-v1.1.md
 - PDF: assets/docs/Tender-DAOQL-Data-Water-Whitepaper-v1.1.pdf
