@@ -13,6 +13,7 @@
 - 相关产品：[相关产品首页](#related-products)，下含 [Tender Education 中国境内 4,000 万元运营预算](#education-financials)、[中国地级市教育机构市场规模](#education-market-size)、[中国教育机构市场地图](#education-market-map) 和 [Tender Life 产品定位](#tender-life)。
 - 市场地图：337 个城市市场观察单元全部上图，支持按 293 个地级市、333 个地级行政单元与 4 个直辖市切换；147 条机构记录（146 条公开官网 + 1 条项目样本）均带来源链接与证据级别，未核验城市不生成机构名称。
 - 竞对文章：[学生状态的入口：教育数据平台与心理测评竞对分析](#education-competitive-landscape)。
+- Tender Life 竞对文章：[不是陪你聊，而是帮你把生活选择走成证据](#tender-life-competitive-landscape)：把通用 AI 与职业/学习平台列为两条主竞对轴，解释 Tender Life 的个人状态、行动闭环和可携带证据。
 - 特性：中英切换、完整导读/精要总纲、深浅色主题、原卷 PDF 预览。
 - 构建：由 AI Studio React/Vite 导出包编译为静态站点，使用相对资源路径，可部署在 GitHub Pages 子目录。
 - 入口：https://mk60dn.github.io/Tender-Whitepaper/tender-research/
