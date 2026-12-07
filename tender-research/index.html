@@ -45,23 +45,6 @@
           loading = false;
         }
       };
-      const installNav = () => {
-        const nav = document.querySelector('nav');
-        if (!nav) return;
-        const roadmap = Array.from(nav.querySelectorAll('button')).find((button) => button.textContent.trim() === '实施路线' || button.textContent.trim() === 'Roadmap');
-        if (!roadmap || nav.querySelector('[data-finance-nav]')) return;
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.dataset.financeNav = 'true';
-        button.textContent = document.documentElement.lang === 'en' ? 'Financials' : '财务核算';
-        button.className = 'py-1 transition-colors whitespace-nowrap shrink-0 cursor-pointer border-b-2 text-stone-600 dark:text-stone-400 border-transparent hover:text-stone-950 dark:hover:text-stone-100';
-        button.addEventListener('click', () => {
-          const scroll = async () => { await loadArticle(); document.getElementById('finance-accounting')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-          if (findArticle()) scroll();
-          else { roadmap.click(); setTimeout(scroll, 180); }
-        });
-        roadmap.after(button);
-      };
       let routingToFinance = false;
       const openFinance = () => {
         if (routingToFinance || location.hash !== '#finance-accounting' || findArticle()) return;
@@ -71,7 +54,7 @@
         roadmap.click();
         setTimeout(async () => { await loadArticle(); document.getElementById('finance-accounting')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); routingToFinance = false; }, 180);
       };
-      const install = () => { installNav(); openFinance(); loadArticle(); };
+      const install = () => { openFinance(); loadArticle(); };
       new MutationObserver(install).observe(root, { childList: true, subtree: true });
       window.addEventListener('hashchange', () => setTimeout(install, 120));
       document.addEventListener('DOMContentLoaded', install);
