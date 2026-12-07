@@ -19,47 +19,64 @@
     />
     <script type="module" crossorigin src="./assets/index-BsJudkTP.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DBkt4nWN.css">
-    <style>
-    .latest-finance-link {
-      position: fixed;
-      right: 18px;
-      bottom: 18px;
-      z-index: 100;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      max-width: min(420px, calc(100vw - 36px));
-      padding: 12px 14px;
-      border: 1px solid rgba(234, 67, 20, .28);
-      border-radius: 14px;
-      background: rgba(248, 244, 243, .96);
-      box-shadow: 0 18px 55px rgba(46, 31, 24, .18);
-      color: #1c1917;
-      text-decoration: none;
-      font-family: "Noto Sans SC", sans-serif;
-      backdrop-filter: blur(12px);
-    }
-    .latest-finance-link b {
-      flex: none;
-      padding: 3px 7px;
-      border-radius: 99px;
-      background: #ea4314;
-      color: white;
-      font-size: 10px;
-      letter-spacing: .04em;
-    }
-    .latest-finance-link span { font-size: 12px; line-height: 1.45; }
-    .latest-finance-link strong { display: block; font-family: "Noto Serif SC", serif; font-size: 14px; }
-    .latest-finance-link:hover { border-color: #ea4314; transform: translateY(-1px); }
-    @media (max-width: 560px) {
-      .latest-finance-link { left: 12px; right: 12px; bottom: 12px; max-width: none; }
-    }
-  </style></head>
+    <link rel="stylesheet" href="./assets/finance-article.css">
+</head>
   <body>
-      <a class="latest-finance-link" href="./subsidiaries-financials.html" aria-label="阅读最新财务研究：Tender PBC 三子公司独立财务核算">
-    <b>NEW</b>
-    <span><strong>三家公司，一本集团账</strong>Tender PBC 三子公司独立财务核算</span>
-  </a>
     <div id="root"></div>
-  </body>
+    <script>
+    (() => {
+      const root = document.getElementById('root');
+      if (!root) return;
+      let loading = false;
+      const findArticle = () => Array.from(document.querySelectorAll('article')).find((node) => node.textContent.includes('Tender 应该怎样真正落地') || node.textContent.includes('How Tender Should Actually Be Built'));
+      const loadArticle = async () => {
+        const article = findArticle();
+        if (!article || article.querySelector('#finance-accounting') || loading) return;
+        loading = true;
+        try {
+          const response = await fetch('./assets/finance-article.html');
+          if (!response.ok) throw new Error(`finance article ${response.status}`);
+          const holder = document.createElement('div');
+          holder.innerHTML = await response.text();
+          if (holder.firstElementChild) article.appendChild(holder.firstElementChild);
+        } catch (error) {
+          console.error(error);
+        } finally {
+          loading = false;
+        }
+      };
+      const installNav = () => {
+        const nav = document.querySelector('nav');
+        if (!nav) return;
+        const roadmap = Array.from(nav.querySelectorAll('button')).find((button) => button.textContent.trim() === '实施路线' || button.textContent.trim() === 'Roadmap');
+        if (!roadmap || nav.querySelector('[data-finance-nav]')) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.dataset.financeNav = 'true';
+        button.textContent = document.documentElement.lang === 'en' ? 'Financials' : '财务核算';
+        button.className = 'py-1 transition-colors whitespace-nowrap shrink-0 cursor-pointer border-b-2 text-stone-600 dark:text-stone-400 border-transparent hover:text-stone-950 dark:hover:text-stone-100';
+        button.addEventListener('click', () => {
+          const scroll = async () => { await loadArticle(); document.getElementById('finance-accounting')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+          if (findArticle()) scroll();
+          else { roadmap.click(); setTimeout(scroll, 180); }
+        });
+        roadmap.after(button);
+      };
+      let routingToFinance = false;
+      const openFinance = () => {
+        if (routingToFinance || location.hash !== '#finance-accounting' || findArticle()) return;
+        const roadmap = Array.from(document.querySelectorAll('nav button')).find((button) => button.textContent.trim() === '实施路线' || button.textContent.trim() === 'Roadmap');
+        if (!roadmap) return;
+        routingToFinance = true;
+        roadmap.click();
+        setTimeout(async () => { await loadArticle(); document.getElementById('finance-accounting')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); routingToFinance = false; }, 180);
+      };
+      const install = () => { installNav(); openFinance(); loadArticle(); };
+      new MutationObserver(install).observe(root, { childList: true, subtree: true });
+      window.addEventListener('hashchange', () => setTimeout(install, 120));
+      document.addEventListener('DOMContentLoaded', install);
+      setTimeout(install, 250);
+    })();
+  </script>
+</body>
 </html>
