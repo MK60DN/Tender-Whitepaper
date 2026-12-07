@@ -10,7 +10,7 @@
 - [从预测到心智化：七幕二十六章](from-prediction-to-mentalization.html)
 - [Tender 应该怎样真正落地：一份 36 个月实施时间表](articles/tender-36-month-roadmap.html)
 - [学生状态的入口：教育数据平台与心理测评竞对分析](articles/tender-education-competitive-landscape.html)
-- [高校毕业生不是机构线索，是 Tender Life 的 C 端用户](articles/tender-life-cend-analysis.html)
+- [Tender Life 高校毕业生 C 端市场](articles/tender-life-cend-analysis.html)
 - 7 篇短文，一篇严格对应白皮书一幕，保留幕内章节顺序
 - 改编自 [Tender 总白皮书 V6.0](../whitepaper.html)
 
