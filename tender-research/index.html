@@ -160,8 +160,8 @@
         const nav = document.querySelector('nav');
         if (!nav) return;
         const order = document.documentElement.lang === 'en'
-          ? ['Overview', 'Prediction', 'Individual', 'Shared', 'Appendices', 'Roadmap', 'Financials', 'Products']
-          : ['总览导读', '预测外化', '个体世界', '共同世界', '附录边界', '实施路线', '财务核算', '相关产品'];
+          ? ['Overview', 'Prediction', 'Individual', 'Shared', 'Appendices', 'Roadmap', 'Financials', 'Product info', 'Product demo']
+          : ['总览导读', '预测外化', '个体世界', '共同世界', '附录边界', '实施路线', '财务核算', '产品信息', '产品演示'];
         const buttons = Array.from(nav.querySelectorAll('button'));
         const byText = new Map(buttons.map((button) => [button.textContent.trim(), button]));
         const ordered = order.map((label) => byText.get(label)).filter(Boolean);
@@ -188,11 +188,23 @@
           const products = document.createElement('button');
           products.type = 'button';
           products.dataset.productsNav = 'true';
-          products.textContent = document.documentElement.lang === 'en' ? 'Products' : '相关产品';
+          products.textContent = document.documentElement.lang === 'en' ? 'Product info' : '产品信息';
           products.className = inactiveClass;
           products.addEventListener('click', () => openRoute('#related-products'));
           const finance = nav.querySelector('[data-finance-nav]');
           finance.after(products);
+        }
+        if (!nav.querySelector('[data-product-demo-nav]')) {
+          const demo = document.createElement('button');
+          demo.type = 'button';
+          demo.dataset.productDemoNav = 'true';
+          demo.textContent = document.documentElement.lang === 'en' ? 'Product demo' : '产品演示';
+          demo.className = inactiveClass;
+          demo.addEventListener('click', () => {
+            window.location.href = './product-demo.html';
+          });
+          const products = nav.querySelector('[data-products-nav]');
+          products.after(demo);
         }
         reorderNav();
       };

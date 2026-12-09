@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <title>Tender Education 高中协作系统：两个 App，七个页面 — Tender Research</title>
+  <meta name="description" content="Tender Education 高中协作系统的产品演示：教师工作 App 四个页面与独立家长 App 三个页面，以真实截图展示证据、确认、知识森林、支持线索与家校闭环。">
+  <meta property="og:title" content="Tender Education 高中协作系统：两个 App，七个页面">
+  <meta property="og:description" content="教师、班主任、助教在一个企业式工作台内协作；家长在独立 App 只看自己孩子的确认后汇总。">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f8f4f3;--paper-deep:#f1ebe8;--card:#fffdf9;--ink:#1c1917;--muted:#6b625d;--line:#ddd5d0;--accent:#ea4314;--accent-soft:#fff0ea;--green:#4b644a;--green-deep:#354c37;--green-soft:#edf2ec;--ochre:#a66a2c;--ochre-soft:#faf0e2;--serif:"Noto Serif SC","Source Serif 4",serif;--sans:"Noto Sans SC","Public Sans",sans-serif;--mono:"JetBrains Mono",monospace;--shadow:0 18px 55px rgba(46,31,24,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 10% 0%,rgba(234,67,20,.06),transparent 28rem),radial-gradient(circle at 88% 16%,rgba(75,100,74,.08),transparent 32rem),var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75}a{color:inherit}
+    .site-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(24px,calc((100vw - 1120px)/2));border-bottom:1px solid rgba(221,213,208,.82);background:rgba(248,244,243,.92);backdrop-filter:blur(16px)}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--ink);color:var(--paper);font-weight:800;font-size:18px}.brand strong{display:block;font-family:var(--serif);font-size:18px;line-height:1.1}.brand small{display:block;margin-top:3px;color:var(--muted);font-size:11px}
+    .nav{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;font-weight:600}.nav a{color:var(--muted);text-decoration:none}.nav a:hover,.nav a[aria-current="page"]{color:var(--accent)}
+    .hero{max-width:1120px;margin:0 auto;padding:72px 24px 34px}.eyebrow{color:var(--accent);font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.13em}h1,h2,h3{font-family:var(--serif);letter-spacing:-.02em}h1{max-width:960px;margin:18px 0 22px;font-size:clamp(38px,6vw,68px);line-height:1.13;font-weight:700}.dek{max-width:820px;margin:0;color:#514944;font-size:clamp(17px,2vw,21px);line-height:1.8}.meta{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:26px;color:var(--muted);font-size:12px}.meta span{display:inline-flex;align-items:center;gap:7px}.dot{width:5px;height:5px;border-radius:99px;background:var(--accent)}
+    .article{max-width:980px;margin:0 auto;padding:20px 24px 90px}.article>section{margin-top:64px}.article h2{margin:0 0 18px;font-size:clamp(28px,4vw,40px);line-height:1.3}.article h3{margin:30px 0 10px;font-size:23px;line-height:1.4}.article p{margin:0 0 16px}.lead{font-size:19px;line-height:1.95}.muted{color:var(--muted)}
+    .stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:32px 0}.stat{padding:20px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.58);box-shadow:var(--shadow)}.stat b{display:block;font-family:var(--serif);font-size:30px;line-height:1.2}.stat span{display:block;margin-top:5px;color:var(--muted);font-size:12px}.stat.green b{color:var(--green)}.stat.hot b{color:var(--accent)}
+    .callout{margin:28px 0;padding:22px 24px;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:0 14px 14px 0;background:var(--green-soft)}.callout strong{font-family:var(--serif);font-size:19px}.callout p:last-child{margin-bottom:0}
+    .app-map{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.app-card{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:var(--shadow)}.app-card .tag{display:inline-block;padding:4px 9px;border-radius:99px;background:var(--paper-deep);color:var(--muted);font-family:var(--mono);font-size:10px}.app-card h3{margin:14px 0 8px;font-size:23px}.app-card p{font-size:14px;color:var(--muted)}.app-card ul{margin:12px 0 0;padding-left:20px;font-size:14px}.app-card.green{border-color:rgba(75,100,74,.3);background:linear-gradient(145deg,#fffdf9,#f1f5ee)}
+    .page-block{margin:70px 0;padding-top:6px}.page-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:18px}.page-index{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.1em}.page-head h2{margin-top:4px}.page-tag{flex:none;padding:6px 10px;border-radius:99px;background:var(--green-soft);color:var(--green-deep);font-size:11px;font-weight:700}
+    .shot{margin:22px 0 18px;border:1px solid var(--line);border-radius:18px;background:#eee9e2;box-shadow:var(--shadow);overflow:hidden}.shot a{display:block;line-height:0}.shot img{display:block;width:100%;height:auto}.shot figcaption{padding:12px 15px;background:var(--card);color:var(--muted);font-size:12px;line-height:1.55}
+    .note-card{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--shadow)}.note-card h3{margin-top:0}.note-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}.note-card ul{margin:10px 0 0;padding-left:20px}.note-card li{margin:5px 0;color:var(--muted)}
+    .table-shell{overflow:auto;margin:22px 0;border:1px solid var(--line);border-radius:14px;background:var(--card)}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:12px 14px;border-bottom:1px solid #eee8e2;text-align:left;vertical-align:top}th{background:var(--paper-deep);font-size:12px;color:var(--muted)}tr:last-child td{border-bottom:0}
+    .quote{margin:34px 0;padding:28px 30px;border-radius:18px;background:var(--ink);color:var(--paper);font-family:var(--serif);font-size:clamp(20px,3vw,28px);line-height:1.55}
+    .badge-row{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.badge{padding:5px 10px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:11px;color:var(--muted)}
+    .footer{max-width:1120px;margin:0 auto;padding:36px 24px 60px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.footer-links{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:18px}.footer a{text-decoration:none;color:var(--green-deep);font-weight:600}.contact{display:flex;align-items:center;gap:16px;margin-top:24px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.contact img{width:92px;height:92px;object-fit:cover;border-radius:12px}.contact strong{display:block;color:var(--ink);font-family:var(--serif);font-size:18px}.contact span{display:block;margin-top:4px}
+    @media(max-width:760px){.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app-map,.note-grid{grid-template-columns:1fr}.page-head{display:block}.page-tag{display:inline-block;margin-top:8px}.nav{gap:10px}.site-header{align-items:flex-start}.contact{align-items:flex-start}.contact img{width:76px;height:76px}}
+    @media(max-width:480px){.hero{padding-top:50px}.article{padding-left:18px;padding-right:18px}.stat-grid{grid-template-columns:1fr 1fr}.stat{padding:15px}.stat b{font-size:25px}}
+    @media print{.site-header{position:static}.shot{break-inside:avoid;box-shadow:none}.page-block{break-inside:avoid}.nav{display:none}}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="./"><span class="brand-mark">T</span><span><strong>Tender Research</strong><small>产品演示 · Product Demo</small></span></a>
+  <nav class="nav" aria-label="主导航">
+    <a href="./">研究志</a>
+    <a aria-current="page" href="./product-demo.html">产品演示</a>
+    <a href="./#roadmap">实施路线</a>
+    <a href="../whitepaper.html">白皮书 V6.0</a>
+    <a href="http://127.0.0.1:8080/ui/education-highschool-staff.html">本地教师端</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">TENDER EDUCATION / PRODUCT DEMO</p>
+    <h1>两个 App，七个页面：把一所高中的协作、证据与支持放进同一张地图</h1>
+    <p class="dek">教师、班主任和助教共用一个企业式工作台；家长使用独立 App，只看自己孩子经过教师确认的内容。下面用七个真实页面截图，展示这套系统如何从课堂与作业证据，走到知识森林、支持线索、家长反馈和次日验证。</p>
+    <div class="meta"><span><i class="dot"></i>E0 产品演示</span><span><i class="dot"></i>模拟识别与模拟手环趋势</span><span><i class="dot"></i>非真实学校生产数据</span></div>
+  </section>
+  <article class="article">
+    <section aria-labelledby="overview">
+      <h2 id="overview">先看结构：不是一个大后台，而是两个清楚入口</h2>
+      <p class="lead">这套产品最重要的结构决定，不是多做了几个页面，而是把“校内协作”和“家长接收”拆成两个独立 App。教师工作 App 负责证据、候选、确认和任务；家长 App 只负责接收确认后的结果、家庭动作和次日检查。</p>
+      <div class="stat-grid">
+        <div class="stat green"><b>2</b><span>独立 App</span></div>
+        <div class="stat"><b>4</b><span>教师工作台页面</span></div>
+        <div class="stat"><b>3</b><span>家长 App 页面</span></div>
+        <div class="stat hot"><b>1</b><span>贯穿两端的证据链</span></div>
+      </div>
+      <div class="app-map">
+        <div class="app-card green">
+          <span class="tag">STAFF APP</span>
+          <h3>教师工作 App</h3>
+          <p>教师、班主任、助教共用一个安装入口，像企业微信一样从消息、通讯录、工作台和我进入工作。工作台固定四个页面。</p>
+          <ul><li>每日任务</li><li>上课状态</li><li>作业状态</li><li>家长反馈</li></ul>
+        </div>
+        <div class="app-card">
+          <span class="tag">PARENT APP</span>
+          <h3>家长 App</h3>
+          <p>单独安装、单独登录、单独推送。只显示自己孩子经过教师确认的内容，不进入员工工作台，也不看到内部 Agent 和原始采集。</p>
+          <ul><li>汇总报告</li><li>知识森林</li><li>心理分析</li></ul>
+        </div>
+      </div>
+      <div class="callout"><strong>一句话记住两端的分工</strong><p>教师工作 App 把证据变成可确认的行动；家长 App 把确认后的行动变成家庭下一步。两端共享证据链，但不共享内部工作过程。</p></div>
+    </section>
+
+    <section class="page-block" aria-labelledby="staff-daily">
+      <div class="page-head"><div><span class="page-index">PAGE 01 / STAFF APP</span><h2 id="staff-daily">每日任务：今天先处理什么</h2></div><span class="page-tag">工作台首页</span></div>
+      <p>每日任务不是展示所有数据，而是把课堂、作业、家长反馈和次日验证整理成有责任人的队列。任务按“马上处理、待确认、待交付、次日验证”分组；每一条都带来源、置信度、责任角色和进入对应页面的按钮。</p>
+      <figure class="shot"><a href="./assets/product-demo/01-staff-daily-tasks.png"><img src="./assets/product-demo/01-staff-daily-tasks.png" alt="教师工作 App 每日任务页面截图" loading="lazy"></a><figcaption>每日任务页：任务队列、知识森林概览与多人 Agent 协同席位出现在同一个工作台，但不互相替代。</figcaption></figure>
+      <div class="note-grid"><div class="note-card"><h3>为什么先放任务</h3><p>老师打开 App 的第一问题不是“孩子画像是什么”，而是“现在最该做什么”。任务队列把这个动作直接推到前面。</p></div><div class="note-card"><h3>Agent 在这里做什么</h3><p>学科助教、支持助教、家长沟通助手和协作协调 Agent 只提供候选、假设、草稿或冲突提示。它们不能直接给家长发送。</p></div></div>
+    </section>
+
+    <section class="page-block" aria-labelledby="staff-class">
+      <div class="page-head"><div><span class="page-index">PAGE 02 / STAFF APP</span><h2 id="staff-class">上课状态：课堂讲到知识森林哪一步</h2></div><span class="page-tag">课堂证据</span></div>
+      <p>上课状态把课堂录音切成课程内容和知识点片段，再绑定教师观察、学生自述和可选手环趋势。页面关心的不只是“今天讲了什么”，而是这个知识点现在走到知识森林的哪一步，是否出现开花候选，以及支持线索是否需要进入班主任任务。</p>
+      <figure class="shot"><a href="./assets/product-demo/02-staff-class-status.png"><img src="./assets/product-demo/02-staff-class-status.png" alt="教师工作 App 上课状态页面截图" loading="lazy"></a><figcaption>上课状态页：课堂证据、知识点阶段、支持线索、开花候选和转人工入口。</figcaption></figure>
+      <div class="card"><div class="note-card"><h3>页面上的关键边界</h3><p>“已点亮”不是“已掌握”，“开花候选”不是“已结果”。支持线索是可校正的假设，不是情绪识别或心理诊断。识别错误可以校正、标记证据不足或转人工复核。</p></div></div>
+    </section>
+
+    <section class="page-block" aria-labelledby="staff-homework">
+      <div class="page-head"><div><span class="page-index">PAGE 03 / STAFF APP</span><h2 id="staff-homework">作业状态：一拍到底，再到知识点与支持</h2></div><span class="page-tag">连续拍照</span></div>
+      <p>作业状态不是普通相册。它把全部页面、质量门、题目切分、批改候选、知识点关联、支持线索、开花候选、助教任务和家长反馈状态串成一条链。模糊、缺页和低置信度不会自动更新知识森林，也不会进入家长可见范围。</p>
+      <figure class="shot"><a href="./assets/product-demo/03-staff-homework-status.png"><img src="./assets/product-demo/03-staff-homework-status.png" alt="教师工作 App 作业状态页面截图" loading="lazy"></a><figcaption>作业状态页：全部作业页、质量门、批改候选、知识点与支持线索在同一页面闭环。</figcaption></figure>
+      <div class="note-grid"><div class="note-card"><h3>全部页面</h3><p>家长包必须包含该学生本次作业的全部页面。不能只发“最好看的一页”，也不能把模糊页藏在内部。</p></div><div class="note-card"><h3>两次派单</h3><p>学科问题进入助教任务；支持问题进入班主任任务。两条任务可以来自同一题，但结论不能混成一个。</p></div></div>
+    </section>
+
+    <section class="page-block" aria-labelledby="staff-feedback">
+      <div class="page-head"><div><span class="page-index">PAGE 04 / STAFF APP</span><h2 id="staff-feedback">家长反馈：选择、确认，再发送</h2></div><span class="page-tag">仅班主任</span></div>
+      <p>家长反馈页面只给班主任或明确授权角色使用。班主任选择上课状态、作业状态和支持汇总，预览固定模板，确认后发送到独立家长 App。发送之后，家长查看、确认收到、申请复核和班主任撤回都进入审计链。</p>
+      <figure class="shot"><a href="./assets/product-demo/04-staff-parent-feedback.png"><img src="./assets/product-demo/04-staff-parent-feedback.png" alt="教师工作 App 家长反馈页面截图" loading="lazy"></a><figcaption>家长反馈页：选择交付内容、预览模板、确认发送，并把回执和复核重新接回教师工作台。</figcaption></figure>
+      <div class="callout"><strong>家长包不包含什么</strong><p>课堂原始录音、手环原始数据、教师内部备注、其他学生信息、未经教师确认的候选，都不进入家长 App。</p></div>
+    </section>
+    <section aria-labelledby="parent-intro">
+      <h2 id="parent-intro">家长 App：只看自己孩子，按需汇总</h2>
+      <p class="lead">家长 App 是独立入口，不复用员工工作台。它只有三个页面：汇总报告、知识森林和心理分析。家长看到的不是内部过程，而是教师确认后的完整反馈、一个家庭动作和次日检查点。</p>
+    </section>
+
+    <section class="page-block" aria-labelledby="parent-summary">
+      <div class="page-head"><div><span class="page-index">PAGE 05 / PARENT APP</span><h2 id="parent-summary">汇总报告：最近一次反馈是什么</h2></div><span class="page-tag">确认后可见</span></div>
+      <p>汇总报告把一次作业和课堂反馈压成家长可以阅读的结构：学习概览、全部作业页、教师确认结果、知识森林摘要、今晚一个家庭动作、次日检查点，以及查看回执和复核申请。</p>
+      <figure class="shot"><a href="./assets/product-demo/05-parent-summary.png"><img src="./assets/product-demo/05-parent-summary.png" alt="家长 App 汇总报告页面截图" loading="lazy"></a><figcaption>汇总报告页：没有教师确认前，家长看到的是等待状态；确认后才显示完整反馈包。</figcaption></figure>
+      <div class="note-card"><h3>为什么不是实时监控</h3><p>家长不需要盯着孩子的每一次动作。系统按需汇总，只在教师确认后更新，让家长把注意力放在一个可以完成的家庭动作上。</p></div>
+    </section>
+
+    <section class="page-block" aria-labelledby="parent-forest">
+      <div class="page-head"><div><span class="page-index">PAGE 06 / PARENT APP</span><h2 id="parent-forest">知识森林：孩子现在学到哪里</h2></div><span class="page-tag">阶段摘要</span></div>
+      <p>家长看到的不是完整内部证据，而是教师确认后的阶段摘要：已点亮、开花候选、介入中、已结果或回落。每个节点都带文字说明、证据数量和最近更新时间。</p>
+      <figure class="shot"><a href="./assets/product-demo/06-parent-knowledge-forest.png"><img src="./assets/product-demo/06-parent-knowledge-forest.png" alt="家长 App 知识森林页面截图" loading="lazy"></a><figcaption>知识森林页：阶段用于理解成长轨迹，不是给孩子贴能力标签。</figcaption></figure>
+    </section>
+
+    <section class="page-block" aria-labelledby="parent-support">
+      <div class="page-head"><div><span class="page-index">PAGE 07 / PARENT APP</span><h2 id="parent-support">心理分析：给家庭支持，不做诊断</h2></div><span class="page-tag">非实时汇总</span></div>
+      <p>心理分析页面呈现学习负荷、恢复节律和家庭支持建议。它只显示教师确认后的支持汇总，不展示手环原始数据、内部置信度、具体情绪标签或心理诊断。</p>
+      <figure class="shot"><a href="./assets/product-demo/07-parent-support-analysis.png"><img src="./assets/product-demo/07-parent-support-analysis.png" alt="家长 App 心理分析页面截图" loading="lazy"></a><figcaption>心理分析页：支持建议必须能被理解、执行和复盘，不能被写成临床结论。</figcaption></figure>
+      <div class="callout"><strong>看到这里，应该记住的边界</strong><p>家长 App 只接收确认后的结果，不支持实时监控；教师工作 App 保留内部证据、候选和 Agent 队列；两端共享证据链，不共享内部工作过程。</p></div>
+    </section>
+
+    <section aria-labelledby="evidence-chain">
+      <h2 id="evidence-chain">一条完整的证据链</h2>
+      <p>七个页面不是七个独立功能，而是同一条链路的不同观察位置：</p>
+      <div class="table-shell"><table><thead><tr><th>阶段</th><th>教师工作 App</th><th>家长 App</th><th>证据变化</th></tr></thead><tbody><tr><td>采集</td><td>上课状态、作业状态连续采集</td><td>等待</td><td>课堂切片、全部作业页、来源与置信度</td></tr><tr><td>候选</td><td>学科助教、支持助教、家长沟通助手生成候选</td><td>不可见</td><td>候选、假设、草稿</td></tr><tr><td>确认</td><td>教师确认、校正、标记证据不足或转人工</td><td>不可见</td><td>正式证据、责任人和版本</td></tr><tr><td>交付</td><td>班主任选择内容并生成反馈包</td><td>接收确认后的汇总</td><td>全部页面、家庭动作、次日检查</td></tr><tr><td>回流</td><td>家长回执、复核申请、次日微测</td><td>确认收到或申请复核</td><td>结果、冲突、回落或新的验证</td></tr></tbody></table></div>
+    </section>
+
+    <section aria-labelledby="states">
+      <h2 id="states">知识森林不是一枚永久标签</h2>
+      <p>同一个知识点可以经历多个阶段：</p>
+      <div class="badge-row"><span class="badge">未点亮</span><span class="badge">已点亮</span><span class="badge">开花候选</span><span class="badge">介入中</span><span class="badge">已结果</span><span class="badge">回落</span></div>
+      <p>点亮只表示真实任务触及了知识点；开花候选表示教师介入后出现可观察改善；结果必须由新题、迁移题或延迟复测独立通过；回落表示新证据挑战旧结果。任何阶段都必须有来源、确认人和时间，不允许静默覆盖。</p>
+    </section>
+
+    <section aria-labelledby="agents">
+      <h2 id="agents">多人 Agent 是协作席位，不是外发按钮</h2>
+      <div class="note-grid"><div class="note-card"><h3>学科助教</h3><p>生成批改、知识点和讲评候选，提交给教师确认。</p></div><div class="note-card"><h3>支持助教</h3><p>整理支持线索和转真人提示，不做心理诊断。</p></div><div class="note-card"><h3>家长沟通助手</h3><p>按模板起草反馈包，不能直接发送。</p></div><div class="note-card"><h3>协作协调 Agent</h3><p>汇总冲突、待确认项和次日验证，不替班主任签字。</p></div></div>
+      <p>每个席位都支持 AI、真人、真人 + Agent 混合和影子观察。AI 被真人接管后只能补充背景，不能继续改写已接管字段。</p>
+    </section>
+
+    <section aria-labelledby="try-it">
+      <h2 id="try-it">怎么看这套演示</h2>
+      <div class="note-card"><h3>本地运行入口</h3><ul><li>教师工作 App：<a href="http://127.0.0.1:8080/ui/education-highschool-staff.html">http://127.0.0.1:8080/ui/education-highschool-staff.html</a></li><li>家长 App：<a href="http://127.0.0.1:8080/ui/education-highschool-parent.html">http://127.0.0.1:8080/ui/education-highschool-parent.html</a></li><li>产品结构：教师工作 App 四个页面、家长 App 三个页面；本页已按页面逐项说明。</li></ul></div>
+      <p>公开页面展示的是产品结构与交互设计。真实 OCR、真实课堂录音切片、真实手环接入、真实教学效果和录取预测尚未接入；演示中的林晨、周老师、高二（3）班和模拟趋势只用于交互验收。</p>
+    </section>
+
+    <div class="quote">教师工作 App 管理证据、候选、确认和校内任务；家长 App 接收确认后的结果、家庭动作和次日检查。两个 App 共享证据链，但不共享内部工作过程。</div>
+  </article>
+</main>
+
+<footer class="footer">
+  <div class="footer-links"><a href="./">Tender Research</a><a href="../index.html">白皮书文库</a><a href="../whitepaper.html">总白皮书 V6.0</a><a href="../mentalization-data-whitepaper.html">心智化数据 V1.0</a><a href="https://github.com/MK60DN/Tender-Whitepaper/issues/new?template=whitepaper_feedback.yml">提供反馈</a></div>
+  <p>本文是 E0 产品演示与交互说明，不构成真实学校上线、情绪识别、心理诊断、教学效果或录取预测证明。</p>
+  <div class="contact"><img src="./assets/wechat-contact-full-Bn-UJ3de.jpg" alt="Tender 联系二维码"><div><strong>和 Tender 团队聊聊</strong><span>产品试点、学校合作、数据与方法评审，欢迎带着具体场景来。</span></div></div>
+</footer>
+</body>
+</html>
