@@ -2,7 +2,7 @@
 
 > **最新更新 / Latest update · 2026-12-09**
 >
-> 新增 [Tender Education 高中协作系统产品演示](https://mk60dn.github.io/Tender-Whitepaper/tender-research/product-demo.html)：用 7 张页面截图展示教师工作 App 的每日任务、上课状态、作业状态、家长反馈，以及独立家长 App 的汇总报告、知识森林、心理分析。研究志导航将“相关产品”改为“产品信息”，并在其后新增“产品演示”入口。
+> 新增 [Tender Education 高中协作系统产品演示](https://mk60dn.github.io/Tender-Whitepaper/tender-research/#product-demo)：用 7 张页面截图展示教师工作 App 的每日任务、上课状态、作业状态、家长反馈，以及独立家长 App 的汇总报告、知识森林、心理分析。研究志导航将“相关产品”改为“产品信息”，并在其后新增“产品演示”入口。
 >
 > **上一版更新 · 2026-12-07**
 >

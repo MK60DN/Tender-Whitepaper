@@ -21,6 +21,7 @@
     <link rel="stylesheet" crossorigin href="./assets/index-DBkt4nWN.css">
     <link rel="stylesheet" href="./assets/finance-article.css">
     <link rel="stylesheet" href="./assets/related-products.css">
+    <link rel="stylesheet" href="./assets/product-demo.css">
     <link rel="stylesheet" href="./assets/vendor/leaflet/leaflet.css">
     <link rel="stylesheet" href="./assets/market-map.css?v=20261207b">
     <link rel="stylesheet" href="./assets/life-career-map.css?v=20261207b">
@@ -35,6 +36,7 @@
       const routes = {
         '#finance-accounting': { file: './assets/finance-article.html', nav: 'finance' },
         '#related-products': { file: './assets/related-products.html', nav: 'products' },
+        '#product-demo': { file: './assets/product-demo.html', nav: 'demo' },
         '#education-financials': { file: './assets/education-financials-v2.html?v=20261207c', nav: 'products' },
         '#education-market-size': { file: './assets/education-market-size.html?v=20261207a', nav: 'products' },
         '#education-market-map': { file: './assets/education-market-map.html?v=20261207b', nav: 'products' },
@@ -92,9 +94,11 @@
       const setNavState = (active) => {
         const finance = document.querySelector('[data-finance-nav]');
         const products = document.querySelector('[data-products-nav]');
+        const demo = document.querySelector('[data-product-demo-nav]');
         const roadmap = findRoadmapButton();
         if (finance) finance.className = active === 'finance' ? activeClass : inactiveClass;
         if (products) products.className = active === 'products' ? activeClass : inactiveClass;
+        if (demo) demo.className = active === 'demo' ? activeClass : inactiveClass;
         if (roadmap) roadmap.className = active ? inactiveClass : (roadmapClass || roadmap.className);
       };
       const clearRouteView = () => {
@@ -200,9 +204,7 @@
           demo.dataset.productDemoNav = 'true';
           demo.textContent = document.documentElement.lang === 'en' ? 'Product demo' : '产品演示';
           demo.className = inactiveClass;
-          demo.addEventListener('click', () => {
-            window.location.href = './product-demo.html';
-          });
+          demo.addEventListener('click', () => openRoute('#product-demo'));
           const products = nav.querySelector('[data-products-nav]');
           products.after(demo);
         }

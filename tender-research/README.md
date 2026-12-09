@@ -16,7 +16,7 @@
 - Tender Life 专题：[产品定位](#tender-life)、[高校毕业生 C 端市场](#tender-life-market-size)、[财务模型](#tender-life-financials)、[职业世界地图](#tender-life-career-map)、[竞对分析](#tender-life-competitive-landscape)。市场与财务统一按 1,200 万毕业生、10% 高意图、5% 付费估算 6 万付费用户与 2,394 万元订阅 ARR；TANKA/APODEX 合作仍待商议。
 - 市场地图：337 个城市市场观察单元全部上图，支持按 293 个地级市、333 个地级行政单元与 4 个直辖市切换；147 条机构记录（146 条公开官网 + 1 条项目样本）均带来源链接与证据级别，未核验城市不生成机构名称。
 - 竞对文章：[学生状态的入口：教育数据平台与心理测评竞对分析](#education-competitive-landscape)。
-- 产品演示：[Tender Education 高中协作系统：两个 App，七个页面](product-demo.html)：教师工作 App 四页与独立家长 App 三页的完整截图和边界说明。
+- 产品演示：[Tender Education 高中协作系统：两个 App，七个页面](./#product-demo)：教师工作 App 四页与独立家长 App 三页的完整截图和边界说明。
 - 特性：中英切换、完整导读/精要总纲、深浅色主题、原卷 PDF 预览。
 - 构建：由 AI Studio React/Vite 导出包编译为静态站点，使用相对资源路径，可部署在 GitHub Pages 子目录。
 - 入口：https://mk60dn.github.io/Tender-Whitepaper/tender-research/
